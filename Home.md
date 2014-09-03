@@ -1,6 +1,6 @@
 # Documentation
 
-End-User documentation can be found at http://radicalensemblemd.readthedocs.org/en/latest/
+End-user documentation can be found at http://radicalensemblemd.readthedocs.org/en/latest/
 
 # Planning Documents
 
