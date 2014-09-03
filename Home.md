@@ -5,5 +5,5 @@ End-user documentation can be found at http://radicalensemblemd.readthedocs.org/
 # Planning Documents
 
 * [Use-Cases and Proof-of-Concepts](Use-Cases-and-Proof-Of-Concepts)
-* [EnsembleMD Toolkit 0.1 Release](toolkit_release_0_1)
+* [EnsembleMD Toolkit 0.1 Release](Toolkit-Release-0.1)
  
