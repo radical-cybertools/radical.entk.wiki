@@ -10,6 +10,6 @@
 
 ### Evaluation
 
-**Functional Evaluation**: On Wednesday, October 1st we will have a hands-on session for the RADICAL group in which we walk through all four example scripts and run them on the XSEDE __Stampede__ cluster.
+**Functional Evaluation**: On Wednesday, October 1st there will be a hands-on session for the RADICAL group in which we walk through all four example scripts and run them on the XSEDE __Stampede__ cluster.
 
 **Conceptual Evaluation**: The conceptual soundness of the API has to be evaluated by modeling all currently existing use-cases as proof-of-concept / mock-up scripts. These scripts don't necessarily need to execute the workload, but they have to capture the entire logic and data-flow of the respective use-case. 
