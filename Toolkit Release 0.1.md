@@ -2,11 +2,13 @@
 
 ### Objectives
 
+* The library should be functionally capable of running at least one example for each of the following scenarios: (1) Bag of Task, (2) Pipeline, (3) Simulation-Analysis and (4) ReplicaExchange on the XSEDE __Stampede__ cluster.
 
-**Functionality**: The library should be functionally capable of running at least one example for each of the following scenarios: (1) Bag of Task, (2) Pipeline, (3) Simulation-Analysis and (4) ReplicaExchange on the XSEDE __Stampede__ cluster.
+* The library should provide a complete set of end-user documentation that allows non-developers to get started with EnsembleMD toolkit without any directions from our end. 
 
-**Documentation**: 
-
+* The library should support all currently existing science use-cases:
+  * HT-BAC
+  * ...
 
 ### Evaluation
 
