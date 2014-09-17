@@ -9,6 +9,10 @@ End-user documentation can be found at http://radicalensemblemd.readthedocs.org/
 * [EnsembleMD Toolkit 0.2 Release](Toolkit-Release-0.2) (November 1st - Usability)
 * [EnsembleMD Toolkit 0.3 Release](Toolkit-Release-0.3) (December 1st - Scalability/Performance)
 
+# Other Documents
+
+* TODO items from CDI meetings: https://docs.google.com/document/d/1CcIHpjSx97xrfTBJUtuadSuFSNwe52e4ATphm3HpG_Y/edit
+* ExTASY testing protocol: https://docs.google.com/spreadsheets/d/1dzDsTRP1QeX-4ZKI-kKrAF0mDwxTdDUSvYCGm1KVopg/edit#gid=0
  
 # Meeting Notes
 
