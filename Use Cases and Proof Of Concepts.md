@@ -2,4 +2,7 @@ The current list of use-case examples that are currently evaluated with Ensemble
 
 ## MTMS
 
-Specific requirements for the MTMS use-case (driven by Bishop): 
+Description of the MTMS use-case (driven by Bishop): 
+
+* What are the kernel?
+* What is the workflow?
