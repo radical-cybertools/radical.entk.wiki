@@ -18,3 +18,4 @@ End-user documentation can be found at http://radicalensemblemd.readthedocs.org/
 
 * [[Notes 09-03-2014]]
 * [[Notes 09-10-2014]]
+* [[Notes 09-17-2014]]
