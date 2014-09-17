@@ -6,3 +6,7 @@ Description of the MTMS use-case (driven by Bishop):
 
 * What are the kernel?
 * What is the workflow?
+
+Questions:
+
+* Can the current 'pipeline' pattern be used to express the use-case above in a sensible way, if not, why? 
