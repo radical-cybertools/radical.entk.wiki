@@ -1,4 +1,4 @@
-**Due date:** October 1st, 2014
+**Due date:** December 1. 2014
 
 ### Objectives
 
