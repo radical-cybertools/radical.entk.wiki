@@ -5,9 +5,14 @@ End-user documentation can be found at http://radicalensemblemd.readthedocs.org/
 # Planning Documents
 
 * [Use-Cases and Proof-of-Concepts](Use-Cases-and-Proof-Of-Concepts)
-* [EnsembleMD Toolkit 0.1 Release](Toolkit-Release-0.1) (December 1st - Functionality)
-* [EnsembleMD Toolkit 0.3 Release](Toolkit-Release-0.3) (February 1st - Usability)
-* [EnsembleMD Toolkit 0.4 Release](Toolkit-Release-0.4) (~ April 1st - Scalability/Performance)
+
+# Release Planning
+
+Release                                               | Release Date           
+------------------------------------------------------|---------------
+[EnsembleMD Toolkit 0.2 Release](Toolkit-Release-0.2) | ~ December 1st  
+[EnsembleMD Toolkit 0.3 Release](Toolkit-Release-0.3) | ~ February 1st 
+[EnsembleMD Toolkit 0.4 Release](Toolkit-Release-0.4) | ~ April 1st    
 
 # Other Documents
 
