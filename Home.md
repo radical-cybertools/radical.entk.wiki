@@ -1,9 +1,6 @@
 # Documentation
 
-End-user documentation can be found at http://radicalensemblemd.readthedocs.org/en/latest/
-
-# Planning Documents
-
+* End-user documentation can be found at http://radicalensemblemd.readthedocs.org/en/latest/
 * [Use-Cases and Proof-of-Concepts](Use-Cases-and-Proof-Of-Concepts)
 
 # Release Planning
