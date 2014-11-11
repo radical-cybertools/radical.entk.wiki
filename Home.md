@@ -7,10 +7,10 @@
 
 Release                                               | Release Date   | Status   | Git Tag
 ------------------------------------------------------|----------------|----------|--------
-[EnsembleMD Toolkit 0.1 Release](Toolkit-Release-0.1) | ~ December 1st | Released | [0.1](https://github.com/radical-cybertools/radical.ensemblemd/tree/0.1)
-[EnsembleMD Toolkit 0.2 Release](Toolkit-Release-0.2) | ~ December 1st | x
-[EnsembleMD Toolkit 0.3 Release](Toolkit-Release-0.3) | ~ February 1st | x
-[EnsembleMD Toolkit 0.4 Release](Toolkit-Release-0.4) | ~ April 1st    | x
+[EnsembleMD Toolkit 0.1](Toolkit-Release-0.1) | ~ December 1st | Released | [0.1](https://github.com/radical-cybertools/radical.ensemblemd/tree/0.1)
+[EnsembleMD Toolkit 0.2](Toolkit-Release-0.2) | ~ December 1st | x
+[EnsembleMD Toolkit 0.3](Toolkit-Release-0.3) | ~ February 1st | x
+[EnsembleMD Toolkit 0.4](Toolkit-Release-0.4) | ~ April 1st    | x
 
 # Other Documents
 
