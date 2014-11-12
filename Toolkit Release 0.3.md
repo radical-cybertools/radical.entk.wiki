@@ -46,10 +46,6 @@ TODO
 
   Task | Assigned | Status
   -----|----------|-------
-  Overal grooming                            | Ole | WIP
-  Tutorial / getting started guide [1]       | Ole | WIP
-
-  * [1] http://radicalensemblemd.readthedocs.org/en/latest/getstarted.html
 
 ## Dissemination / Integration
 
@@ -57,6 +53,3 @@ TODO
 
   Task | Assigned | Status
   -----|----------|-------
-  Present / demo CoCo/Amber example to ExTASY folks     | Shantenu/Ole/Vivek | ?
-  Present / demo Gromacs/LSDMAP example to ExTASY folks | Shantenu/Ole/Vivek | ?
-  Present / demo RepEx example to CDI folks             | Shantenu/Ole/Antons| ?
