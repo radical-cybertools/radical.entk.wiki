@@ -45,6 +45,18 @@ Maturing of existing codebases and example fragments. Consistent documentation.
   * [5] https://github.com/radical-cybertools/radical.ensemblemd/tree/master/usecases/extasy_gromacs_lsdmap
   * [6] https://github.com/radical-cybertools/radical.ensemblemd/tree/master/usecases/extasy_coco_amber
 
+### **All-Pairs**
+
+**Primarily responsible:** Giannis
+
+  Task | Assigned | Status
+  -----|----------|-------
+  Rudimentary unit-test template                   | Ole       | WIP
+  Implement All-Pairs backend                      | Giannis   | ?
+  Finalize / document 'generic' example            | Giannis   | ?
+  Document API                                     | Giannis   | ?
+  Create and document science use-case             | Giannis   | ?
+
 ### **Replica-Exchange**
 
 **Primarily responsible:** Antons
