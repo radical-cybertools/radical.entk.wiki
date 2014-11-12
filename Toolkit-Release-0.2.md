@@ -56,10 +56,23 @@ Maturing of existing codebases and example fragments. Consistent documentation.
   Finalize documentation [3] [4] [5]                    | Antons   | ?
   Create and document working CDI use-case [6]          | Antons   | ?
 
-### Documentation 
+## Documentation 
+
+**Primarily responsible:** Ole
 
   Task | Assigned | Status
   -----|----------|-------
+  Overal grooming                            | Ole | WIP
   Tutorial / getting started guide [1]       | Ole | WIP
 
   * [1] http://radicalensemblemd.readthedocs.org/en/latest/getstarted.html
+
+## Dissemination
+
+**Primarily responsible:** Shantenu
+
+  Task | Assigned | Status
+  -----|----------|-------
+  Present CoCo/Amber example to ExTASY folks     | Shantenu/Ole/Vivek | ?
+  Present Gromacs/LSDMAP example to ExTASY folks | Shantenu/Ole/Vivek | ?
+  Present RepEx example to CDI folks             | Shantenu/Ole/Antons| ?
