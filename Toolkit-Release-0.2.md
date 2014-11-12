@@ -45,18 +45,16 @@ Maturing of existing codebases and example fragments. Consistent documentation.
   * [5] https://github.com/radical-cybertools/radical.ensemblemd/tree/master/usecases/extasy_gromacs_lsdmap
   * [6] https://github.com/radical-cybertools/radical.ensemblemd/tree/master/usecases/extasy_coco_amber
 
-* **Replica-Exchange**
+### **Replica-Exchange**
 
 **Primarily responsible:** Antons
 
   Task | Assigned | Status
   -----|----------|-------
-  Implement remaining data deps.                        | Ole   | ?
-  Rudimentary unit-test template                        | Ole   | WIP
-  Finalize examples [1] [2] [3]                         | Ole   | ?
-  Finalize documentation [4]                            | Ole   | ?
-  Finalize and document LSDMap/GROMACS use-case [5]     | Vivek | ?
-  Create / implement / document CoCo/Amber use-case [6] | Vivek | ? 
+  Rudimentary unit-test template                        | Ole      | WIP
+  Finalize examples [1] [2]                             | Antons   | ?
+  Finalize documentation [3] [4] [5]                    | Antons   | ?
+  Create and document working CDI use-case [6]          | Antons   | ?
 
 ### Documentation 
 
