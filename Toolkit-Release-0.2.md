@@ -4,9 +4,11 @@
 
 Maturing of existing codebases and example fragments. Consistent documentation. 
 
-### Patterns
+## Patterns
 
-* **Pipeline**
+### Pipeline
+
+**Primarily responsible:** Ole
 
   Task | Assigned | Status
   -----|----------|-------
@@ -23,7 +25,9 @@ Maturing of existing codebases and example fragments. Consistent documentation.
   * [5] http://radicalensemblemd.readthedocs.org/en/latest/library.html#pipleline-pattern-api
   * [6] https://github.com/radical-cybertools/radical.ensemblemd/tree/master/usecases/ucl_htbac
 
-* **Simulation-Analysis-Loop**
+### Simulation-Analysis-Loop
+
+**Primarily responsible:** Vivek
 
   Task | Assigned | Status
   -----|----------|-------
@@ -41,6 +45,18 @@ Maturing of existing codebases and example fragments. Consistent documentation.
   * [5] https://github.com/radical-cybertools/radical.ensemblemd/tree/master/usecases/extasy_gromacs_lsdmap
   * [6] https://github.com/radical-cybertools/radical.ensemblemd/tree/master/usecases/extasy_coco_amber
 
+* **Replica-Exchange**
+
+**Primarily responsible:** Antons
+
+  Task | Assigned | Status
+  -----|----------|-------
+  Implement remaining data deps.                        | Ole   | ?
+  Rudimentary unit-test template                        | Ole   | WIP
+  Finalize examples [1] [2] [3]                         | Ole   | ?
+  Finalize documentation [4]                            | Ole   | ?
+  Finalize and document LSDMap/GROMACS use-case [5]     | Vivek | ?
+  Create / implement / document CoCo/Amber use-case [6] | Vivek | ? 
 
 ### Documentation 
 
