@@ -48,8 +48,8 @@ Performance metrics, tests and scaling-up science use-cases.
 
   Task | Assigned | Status
   -----|----------|-------
-  Add test cases for all methods / placeholders, etc. | Giannis | x
-  Implement performance tests / collect test results | Giannis | x
+  Add test cases for all methods / placeholders, etc. | Antons | x
+  Implement performance tests / collect test results | Antons | x
 
 ## Application Kernels
 
