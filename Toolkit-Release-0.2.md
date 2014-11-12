@@ -11,6 +11,7 @@ Maturing of existing codebases and example fragments. Consistent documentation.
   Task | Assigned | Status
   -----|----------|-------
   Implement proper parallel execution       | Ole | WIP
+  Rudimentary unit-test template            | Ole | WIP
   Finalize examples [1] [2]                 | Ole | WIP
   Finalize documentation [3] [4] [5]        | Ole | WIP
   Finalize and document HT-BAC Use-Case [6] | Ole | WIP
@@ -27,6 +28,7 @@ Maturing of existing codebases and example fragments. Consistent documentation.
   Task | Assigned | Status
   -----|----------|-------
   Implement remaining data deps.                    | Ole   | ?
+  Rudimentary unit-test template                    | Ole   | WIP
   Finalize examples [1] [2] [3]                     | Ole   | ?
   Finalize documentation [4]                        | Ole   | ?
   Finalize and document LSDMap/GROMACS use-case [5] | Vivek | ?
