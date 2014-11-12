@@ -4,13 +4,14 @@
 
 Performance metrics, tests and scaling-up science use-cases. Paper writing.
 
-## Performance Metrics
+## General Tasks
 
 **Primarily responsible:** Ole
 
   Task | Assigned | Status
   -----|----------|-------
   Document **simple** performance testing framework / procedure | Ole | x
+  Provide template for EnMD-based command-line tools | Ole | x
 
 ## Patterns
 
@@ -34,6 +35,7 @@ Performance metrics, tests and scaling-up science use-cases. Paper writing.
   Add test cases for all methods / placeholders, etc. | Vivek | x
   Implement performance tests / collect test results | Vivek | x
   Write paper section about pattern | Vivek | x
+  Write tool to replace ``extasy`` cmd-line tool using cmd-line tool framework | Vivek | x
 
 
 ### All-Pairs
@@ -55,7 +57,7 @@ Performance metrics, tests and scaling-up science use-cases. Paper writing.
   Add test cases for all methods / placeholders, etc. | Antons | x
   Implement performance tests / collect test results | Antons | x
   Write paper section about pattern | Antons | x
-
+  Write tools to replace ``CDI`` cmd-line tool using cmd-line tool framework | Antons | x
 
 ## Application Kernels
 
@@ -66,7 +68,6 @@ Performance metrics, tests and scaling-up science use-cases. Paper writing.
   Implement tool-level abstraction for AMBER   | Ole | x
   Implement tool-level abstraction for GROMACS | Ole | x
   Write paper section about Kernels | Ole | x
-
 
 ## Documentation 
 
@@ -81,3 +82,4 @@ Performance metrics, tests and scaling-up science use-cases. Paper writing.
 
   Task | Assigned | Status
   -----|----------|-------
+  Deliver EnMD Tutorial (scope?) | All | x
