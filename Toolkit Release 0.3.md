@@ -2,7 +2,7 @@
 
 ## Objectives
 
-Performance metrics, tests and scaling-up science use-cases. 
+Performance metrics, tests and scaling-up science use-cases. Paper writing.
 
 ## Performance Metrics
 
@@ -22,6 +22,7 @@ Performance metrics, tests and scaling-up science use-cases.
   -----|----------|-------
   Add test cases for all methods / placeholders, etc. | Ole | x
   Implement performance tests / collect test results | Ole | x
+  Write paper section about pattern | Ole | x
   
 
 ### Simulation-Analysis-Loop
@@ -32,6 +33,8 @@ Performance metrics, tests and scaling-up science use-cases.
   -----|----------|-------
   Add test cases for all methods / placeholders, etc. | Vivek | x
   Implement performance tests / collect test results | Vivek | x
+  Write paper section about pattern | Vivek | x
+
 
 ### All-Pairs
 
@@ -41,6 +44,7 @@ Performance metrics, tests and scaling-up science use-cases.
   -----|----------|-------
   Add test cases for all methods / placeholders, etc. | Giannis | x
   Implement performance tests / collect test results | Giannis | x
+  Write paper section about pattern | Giannis | x
 
 ### Replica-Exchange
 
@@ -50,6 +54,8 @@ Performance metrics, tests and scaling-up science use-cases.
   -----|----------|-------
   Add test cases for all methods / placeholders, etc. | Antons | x
   Implement performance tests / collect test results | Antons | x
+  Write paper section about pattern | Antons | x
+
 
 ## Application Kernels
 
@@ -59,6 +65,8 @@ Performance metrics, tests and scaling-up science use-cases.
   -----|----------|-------
   Implement tool-level abstraction for AMBER   | Ole | x
   Implement tool-level abstraction for GROMACS | Ole | x
+  Write paper section about Kernels | Ole | x
+
 
 ## Documentation 
 
