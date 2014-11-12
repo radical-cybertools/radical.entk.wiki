@@ -2,7 +2,7 @@
 
 ## Objectives
 
-Stabilization of existing codebases and example fragments. Consistent documentation. 
+Maturing of existing codebases and example fragments. Consistent documentation. 
 
 ### Patterns
 
@@ -23,6 +23,22 @@ Stabilization of existing codebases and example fragments. Consistent documentat
   * [6] https://github.com/radical-cybertools/radical.ensemblemd/tree/master/usecases/ucl_htbac
 
 * **Simulation-Analysis-Loop**
+
+  Task | Assigned | Status
+  -----|----------|-------
+  Implement remaining data deps.                    | Ole   | ?
+  Finalize examples [1] [2] [3]                     | Ole   | ?
+  Finalize documentation [4]                        | Ole   | ?
+  Finalize and document LSDMap/GROMACS use-case [5] | Vivek | ?
+  Create / implement CoCo/Amber use-case [6]        | Vivek | ? 
+
+  * [1] https://github.com/radical-cybertools/radical.ensemblemd/blob/master/examples/simulation_analysis_loop.py
+  * [2] https://github.com/radical-cybertools/radical.ensemblemd/blob/master/examples/multiple_simulations_multiple_analysis.py
+  * [3] https://github.com/radical-cybertools/radical.ensemblemd/blob/master/examples/multiple_simulations_single_analysis.py
+  * [4] http://radicalensemblemd.readthedocs.org/en/latest/library.html#simulationanalysisloop-pattern-api
+  * [5] https://github.com/radical-cybertools/radical.ensemblemd/tree/master/usecases/extasy_gromacs_lsdmap
+  * [6] https://github.com/radical-cybertools/radical.ensemblemd/tree/master/usecases/extasy_coco_amber
+
 
 ### Documentation 
 
