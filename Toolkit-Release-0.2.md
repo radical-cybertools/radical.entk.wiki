@@ -79,12 +79,12 @@ Maturing of existing codebases and example fragments. Consistent documentation.
 
   * [1] http://radicalensemblemd.readthedocs.org/en/latest/getstarted.html
 
-## Dissemination
+## Dissemination / Integration
 
 **Primarily responsible:** Shantenu
 
   Task | Assigned | Status
   -----|----------|-------
-  Present CoCo/Amber example to ExTASY folks     | Shantenu/Ole/Vivek | ?
-  Present Gromacs/LSDMAP example to ExTASY folks | Shantenu/Ole/Vivek | ?
-  Present RepEx example to CDI folks             | Shantenu/Ole/Antons| ?
+  Present / demo CoCo/Amber example to ExTASY folks     | Shantenu/Ole/Vivek | ?
+  Present / demo Gromacs/LSDMAP example to ExTASY folks | Shantenu/Ole/Vivek | ?
+  Present / demo RepEx example to CDI folks             | Shantenu/Ole/Antons| ?
