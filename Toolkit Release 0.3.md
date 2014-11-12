@@ -2,7 +2,15 @@
 
 ## Objectives
 
-TODO 
+Performance metrics, tests and scaling-up science use-cases. 
+
+## Performance Metrics
+
+**Primarily responsible:** Ole
+
+  Task | Assigned | Status
+  -----|----------|-------
+  Document **simple** performance testing framework / procedure | Ole | x
 
 ## Patterns
 
@@ -12,6 +20,9 @@ TODO
 
   Task | Assigned | Status
   -----|----------|-------
+  Add test cases for all methods / placeholders, etc. | Ole | x
+  Implement performance tests / collect test results | Ole | x
+  
 
 ### Simulation-Analysis-Loop
 
@@ -19,6 +30,8 @@ TODO
 
   Task | Assigned | Status
   -----|----------|-------
+  Add test cases for all methods / placeholders, etc. | Vivek | x
+  Implement performance tests / collect test results | Vivek | x
 
 ### All-Pairs
 
@@ -26,6 +39,8 @@ TODO
 
   Task | Assigned | Status
   -----|----------|-------
+  Add test cases for all methods / placeholders, etc. | Giannis | x
+  Implement performance tests / collect test results | Giannis | x
 
 ### Replica-Exchange
 
@@ -33,12 +48,17 @@ TODO
 
   Task | Assigned | Status
   -----|----------|-------
+  Add test cases for all methods / placeholders, etc. | Giannis | x
+  Implement performance tests / collect test results | Giannis | x
 
 ## Application Kernels
 
 **Primarily responsible:** Ole
 
-TODO
+  Task | Assigned | Status
+  -----|----------|-------
+  Implement tool-level abstraction for AMBER   | Ole | x
+  Implement tool-level abstraction for GROMACS | Ole | x
 
 ## Documentation 
 
