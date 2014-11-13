@@ -32,10 +32,11 @@ Maturing of existing codebases and example fragments. Consistent documentation.
   Task | Assigned | Status
   -----|----------|-------
   Implement remaining data deps.                        | Ole   | ?
+  Implement remaining data deps.                        | Ole   | ?
   Rudimentary unit-test template                        | Ole   | WIP
   Finalize examples [1] [2] [3]                         | Ole   | ?
   Finalize documentation [4]                            | Ole   | ?
-  Finalize and document LSDMap/GROMACS use-case [5]     | Vivek | ?
+  Finalize and document LSDMap/GROMACS use-case [5]     | Vivek | WIP (merge branches!)
   Create / implement / document CoCo/Amber use-case [6] | Vivek | ? 
 
   * [1] https://github.com/radical-cybertools/radical.ensemblemd/blob/master/examples/simulation_analysis_loop.py
