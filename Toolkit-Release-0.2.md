@@ -31,8 +31,7 @@ Maturing of existing codebases and example fragments. Consistent documentation.
 
   Task | Assigned | Status
   -----|----------|-------
-  Implement remaining data deps.                        | Ole   | ?
-  Implement remaining data deps.                        | Ole   | ?
+  Implement remaining data deps.                        | Ole   | DONE
   Rudimentary unit-test template                        | Ole   | WIP
   Finalize examples [1] [2] [3]                         | Ole   | ?
   Finalize documentation [4]                            | Ole   | ?
