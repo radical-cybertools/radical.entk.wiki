@@ -52,7 +52,7 @@ Maturing of existing codebases and example fragments. Consistent documentation.
   Task | Assigned | Status
   -----|----------|-------
   Rudimentary unit-test template                   | Ole       | WIP
-  Implement All-Pairs backend                      | Giannis   | WIP
+  Implement All-Pairs backend                      | Giannis   | WIP (Under Test)
   Finalize / document 'generic' example            | Giannis   | WIP
   Document API                                     | Giannis   | ?
   Create and document science use-case             | Giannis   | ?
