@@ -57,7 +57,6 @@ Maturing of existing codebases and example fragments. Consistent documentation.
   Document API                                     | Giannis   | ?
   Create and document science use-case             | Giannis   | ?
 
-* UT: Under Testing
 
 ### **Replica-Exchange**
 
