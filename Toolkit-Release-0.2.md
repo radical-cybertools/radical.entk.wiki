@@ -53,9 +53,11 @@ Maturing of existing codebases and example fragments. Consistent documentation.
   -----|----------|-------
   Rudimentary unit-test template                   | Ole       | WIP
   Implement All-Pairs backend                      | Giannis   | WIP
-  Finalize / document 'generic' example            | Giannis   | ?
+  Finalize / document 'generic' example            | Giannis   | WIP
   Document API                                     | Giannis   | ?
   Create and document science use-case             | Giannis   | ?
+
+* UT: Under Testing
 
 ### **Replica-Exchange**
 
