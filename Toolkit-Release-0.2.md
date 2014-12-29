@@ -1,4 +1,4 @@
-### Projected release date: 12-23-2014
+### Projected release date: 01-16-2014
 
 ## Objectives
 
