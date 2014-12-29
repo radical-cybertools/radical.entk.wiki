@@ -13,7 +13,7 @@ Maturing of existing codebases and example fragments. Consistent documentation.
   Task | Assigned | Status
   -----|----------|-------
   Implement proper parallel execution       | Ole | WIP
-  Rudimentary unit-test template            | Ole | WIP
+  Rudimentary unit-test template            | Ole | DONE
   Finalize examples [1] [2]                 | Ole | WIP
   Finalize documentation [3] [4] [5]        | Ole | WIP
   Finalize and document HT-BAC Use-Case [6] | Ole | WIP
@@ -32,7 +32,8 @@ Maturing of existing codebases and example fragments. Consistent documentation.
   Task | Assigned | Status
   -----|----------|-------
   Implement remaining data deps.                        | Ole   | DONE
-  Rudimentary unit-test template                        | Ole   | WIP
+  Rudimentary unit-test template                        | Ole   | DONE
+  CI Integration                                        | Ole   | DONE
   Finalize examples [1] [2] [3]                         | Ole   | ?
   Finalize documentation [4]                            | Ole   | ?
   Finalize and document LSDMap/GROMACS use-case [5]     | Vivek | WIP (merge branches!)
@@ -51,7 +52,8 @@ Maturing of existing codebases and example fragments. Consistent documentation.
 
   Task | Assigned | Status
   -----|----------|-------
-  Rudimentary unit-test template                   | Ole       | WIP
+  Rudimentary unit-test template                   | Ole       | DONE
+  CI Integration                                   | Ole       | WIP
   Implement All-Pairs backend                      | Giannis   | WIP (Under Test)
   Finalize / document 'generic' example            | Giannis   | WIP
   Document API                                     | Giannis   | ?
@@ -64,7 +66,8 @@ Maturing of existing codebases and example fragments. Consistent documentation.
 
   Task | Assigned | Status
   -----|----------|-------
-  Rudimentary unit-test template                        | Ole      | WIP
+  Rudimentary unit-test template                        | Ole      | DONE
+  CI Integration                                        | Ole      | WIP
   Finalize examples [1] [2]                             | Antons   | ?
   Finalize documentation [3] [4] [5]                    | Antons   | ?
   Create and document working CDI use-case [6]          | Antons   | ?
