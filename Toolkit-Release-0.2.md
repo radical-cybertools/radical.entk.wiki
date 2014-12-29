@@ -17,6 +17,8 @@ Maturing of existing codebases and example fragments. Consistent documentation.
   Finalize examples [1] [2]                 | Ole | WIP
   Finalize documentation [3] [4] [5]        | Ole | WIP
   Finalize and document HT-BAC Use-Case [6] | Ole | WIP
+  Basic Performance Characterization        | Ole | WIP
+
 
   * [1] https://github.com/radical-cybertools/radical.ensemblemd/blob/master/examples/bag_of_ensembles.py
   * [2] https://github.com/radical-cybertools/radical.ensemblemd/blob/master/examples/pipeline.py 
@@ -38,6 +40,8 @@ Maturing of existing codebases and example fragments. Consistent documentation.
   Finalize documentation [4]                            | Ole   | ?
   Finalize and document LSDMap/GROMACS use-case [5]     | Vivek | WIP (merge branches!)
   Create / implement / document CoCo/Amber use-case [6] | Vivek | ? 
+  Basic Performance Characterization                    | Ole   | WIP
+
 
   * [1] https://github.com/radical-cybertools/radical.ensemblemd/blob/master/examples/simulation_analysis_loop.py
   * [2] https://github.com/radical-cybertools/radical.ensemblemd/blob/master/examples/multiple_simulations_multiple_analysis.py
@@ -58,6 +62,7 @@ Maturing of existing codebases and example fragments. Consistent documentation.
   Finalize / document 'generic' example            | Giannis   | WIP
   Document API                                     | Giannis   | ?
   Create and document science use-case             | Giannis   | ?
+  Basic Performance Characterization               | Ole       | WIP
 
 
 ### **Replica-Exchange**
@@ -71,6 +76,8 @@ Maturing of existing codebases and example fragments. Consistent documentation.
   Finalize examples [1] [2]                             | Antons   | ?
   Finalize documentation [3] [4] [5]                    | Antons   | ?
   Create and document working CDI use-case [6]          | Antons   | ?
+  Basic Performance Characterization                    | Ole      | WIP
+
 
 ## Documentation 
 
