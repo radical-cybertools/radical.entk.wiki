@@ -58,8 +58,8 @@ Maturing of existing codebases and example fragments. Consistent documentation.
   -----|----------|-------
   Rudimentary unit-test template                   | Ole       | DONE
   CI Integration                                   | Ole       | WIP
-  Implement All-Pairs backend                      | Giannis   | WIP (Under Test)
-  Finalize / document 'generic' example            | Giannis   | WIP
+  Implement All-Pairs backend                      | Giannis   | Done
+  Finalize / document 'generic' example            | Giannis   | WIP(Documenting)
   Document API                                     | Giannis   | ?
   Create and document science use-case             | Giannis   | ?
   Basic Performance Characterization               | Ole       | WIP
