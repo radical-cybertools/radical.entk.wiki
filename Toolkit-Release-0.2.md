@@ -61,7 +61,7 @@ Maturing of existing codebases and example fragments. Consistent documentation.
   Implement All-Pairs backend                      | Giannis   | Done
   Finalize / document 'generic' example            | Giannis   | WIP(Documenting)
   Document API                                     | Giannis   | ?
-  Create and document science use-case             | Giannis   | ?
+  Create and document science use-case             | Giannis   | WIP
   Basic Performance Characterization               | Ole       | Framework in place
 
 
