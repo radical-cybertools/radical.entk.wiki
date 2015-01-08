@@ -38,8 +38,8 @@ Maturing of existing codebases and example fragments. Consistent documentation.
   CI Integration                                        | Ole   | DONE
   Finalize examples [1] [2] [3]                         | Ole   | DONE
   Finalize documentation [4]                            | Ole   | DONE
-  Finalize and document LSDMap/GROMACS use-case [5]     | Vivek | WIP (merge branches!)
-  Create / implement / document CoCo/Amber use-case [6] | Vivek | ? 
+  Finalize and document LSDMap/GROMACS use-case [5]     | Vivek | DONE (documenting)
+  Create / implement / document CoCo/Amber use-case [6] | Vivek | DONE (documenting)
   Basic Performance Characterization                    | Ole   | Framework in place
 
 
