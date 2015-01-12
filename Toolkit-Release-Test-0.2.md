@@ -4,7 +4,9 @@ The aim of the all-hands testing is to assert that (a) EnsembleMD is working cor
 
 ## Testing Procedure
 
-Test results and comments are recorded in GoogleDocs: https://docs.google.com/spreadsheets/d/1N9UUo_t5rbrgyo7mGDtQg1pFajUS2_62zAUsACEqP-Y/
+* Test results and general comments are exclusively recorded in GoogleDocs: https://docs.google.com/spreadsheets/d/1N9UUo_t5rbrgyo7mGDtQg1pFajUS2_62zAUsACEqP-Y/
+* Errors and bugs are exclusively reported in GitHub: https://github.com/radical-cybertools/radical.ensemblemd
+* Questions are exclusively asked via the mailing-list: https://groups.google.com/forum/#!forum/ensemblemd-users
 
 ### 1. Installation 
 
