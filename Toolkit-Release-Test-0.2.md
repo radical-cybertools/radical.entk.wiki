@@ -4,6 +4,8 @@ The aim of the all-hands testing is to assert that (a) EnsembleMD is working cor
 
 ## Testing Procedure
 
+Test results and comments are recorded in GoogleDocs: https://docs.google.com/spreadsheets/d/1N9UUo_t5rbrgyo7mGDtQg1pFajUS2_62zAUsACEqP-Y/
+
 ### 1. Installation 
 
 Point browser to http://radicalensemblemd.readthedocs.org/en/latest and follow the instructions in section two to install EnsembleMD on your 'local' machine, laptop, VM, etc. Report whether you were successful and if yes, report the version number that you see at the end of step 2.1. If you encounter problems, report them at https://github.com/radical-cybertools/radical.ensemblemd.
