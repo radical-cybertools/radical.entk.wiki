@@ -17,8 +17,12 @@ Point browser to http://radicalensemblemd.readthedocs.org/en/latest and follow t
 
 (Please read the whole paragraph before you start)
 
-Point browser to http://radicalensemblemd.readthedocs.org/en/latest and try to figure out how to run an ensemble (or "bag") of `misc.chksum` kernels with 1024 members (or "tasks") on stampede. Each task should use an input file of size 10 kBytes (all input files can be identical). 
+Point browser to http://radicalensemblemd.readthedocs.org/en/latest and try to figure out how to run an ensemble (or "bag") of `misc.chksum` kernels with 128 members (or "tasks") on stampede. Each task should use an input file of size 10 kBytes (all input files can be identical). 
 Furthermore, figure out how you can generate an execution profile and enable it. Report whether you were successful and if yes, report the runtime of your ensemble and upload the profiling log as a Gist (https://gist.github.com/) and report the link. If you encounter problems, report them at https://github.com/radical-cybertools/radical.ensemblemd.
+
+### 3. Scale Up Profiling
+
+
 
 * General documentation review
   * 
