@@ -7,6 +7,7 @@ The aim of the all-hands testing is to assert that (a) EnsembleMD is working cor
 * Test results and general comments are exclusively recorded in GoogleDocs: https://docs.google.com/spreadsheets/d/1N9UUo_t5rbrgyo7mGDtQg1pFajUS2_62zAUsACEqP-Y/
 * Errors and bugs are exclusively reported in GitHub: https://github.com/radical-cybertools/radical.ensemblemd
 * Questions are exclusively asked via the mailing-list: https://groups.google.com/forum/#!forum/ensemblemd-users
+* Log files and profiling outputs are exclusively stored as GitHub Gists (gist.github.com). Links to Gists are added to the Google Doc. 
 
 ### 1. Installation 
 
