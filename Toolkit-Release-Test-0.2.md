@@ -6,11 +6,13 @@ The aim of the all-hands testing is to assert that (a) EnsembleMD is working cor
 
 ### 1. Installation 
 
-Point browser to http://radicalensemblemd.readthedocs.org/en/latest and follow the instructions in section two to install EnsembleMD on your 'local' machine, laptop, VM, etc. Report whether you were successful and if yes, report the version number that the end of step 2.1. If you encounter problems, report them at https://github.com/radical-cybertools/radical.ensemblemd.
+Point browser to http://radicalensemblemd.readthedocs.org/en/latest and follow the instructions in section two to install EnsembleMD on your 'local' machine, laptop, VM, etc. Report whether you were successful and if yes, report the version number that you see at the end of step 2.1. If you encounter problems, report them at https://github.com/radical-cybertools/radical.ensemblemd.
 
 ### 2. Orientation
 
-Point browser to http://radicalensemblemd.readthedocs.org/en/latest and try to figure out how to run an ensemble (or "bag") of tasks with 1024 members (or "tasks") on stampede. 
+(Please read the whole paragraph before you start)
+
+Point browser to http://radicalensemblemd.readthedocs.org/en/latest and try to figure out how to run an ensemble (or "bag") of tasks with 1024 members (or "tasks") on stampede. Furthermore, figure out how you can generate an execution profile and enable it. Report whether you were successful and if yes, report the runtime of your ensemble and upload the profiling log as a Gist (https://gist.github.com/) and report the link. If you encounter problems, report them at https://github.com/radical-cybertools/radical.ensemblemd.
 
 * General documentation review
   * 
