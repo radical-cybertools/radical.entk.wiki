@@ -1,6 +1,6 @@
 ## Introduction
 
-The aim of the all-hands testing is to assert that (a) EnsembleMD is working correctly within the confines of the currently existing examples, and (b) framework overhead and workload execution performance lies within reasonable means. A secondary but not less important goal is to assert  that the documentation has reached a level of maturity at which it can be used and understood by people who are not directly contributing to the project. The test procedure below lays out a set of steps to test the assertions above. 
+The aim of the all-hands testing is to assert that (a) EnsembleMD is working correctly within the confines of the currently existing examples, and (b) framework overhead and workload execution performance lies within reasonable means. A secondary but not less important goal is to assert  that the documentation has reached a level of maturity at which it can be used and understood by people who are not directly contributing to the project. The test procedure below lays out a set of steps to test the assertions above.
 
 ## Testing Procedure
 
@@ -12,6 +12,8 @@ The aim of the all-hands testing is to assert that (a) EnsembleMD is working cor
 ### 1. Installation 
 
 Point browser to http://radicalensemblemd.readthedocs.org/en/latest and follow the instructions in section two to install EnsembleMD on your 'local' machine, laptop, VM, etc. Report whether you were successful and if yes, report the version number that you see at the end of step 2.1. If you encounter problems, report them at https://github.com/radical-cybertools/radical.ensemblemd.
+
+**Use this installation / virtualenv for all other steps and tasks!** 
 
 ### 2. Orientation
 
