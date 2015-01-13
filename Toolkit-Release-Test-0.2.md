@@ -9,6 +9,10 @@ The aim of the all-hands testing is to assert that (a) EnsembleMD is working cor
 * Questions are exclusively asked via the mailing-list: https://groups.google.com/forum/#!forum/ensemblemd-users
 * Log files and profiling outputs are exclusively stored as GitHub Gists (gist.github.com). Links to Gists are added to the Google Doc. 
 
+### 0. Preparation 
+
+Open the spreadsheet in Google Docs (https://docs.google.com/spreadsheets/d/1N9UUo_t5rbrgyo7mGDtQg1pFajUS2_62zAUsACEqP-Y), right-click on the tab called "TEMPLATE" at the bottom and select "Duplicate". Rename the tab to your name.  
+
 ### 1. Installation 
 
 Point browser to http://radicalensemblemd.readthedocs.org/en/latest and follow the instructions in section two to install EnsembleMD on your 'local' machine, laptop, VM, etc. Report whether you were successful and if yes, report the version number that you see at the end of step 2.1. If you encounter problems, report them at https://github.com/radical-cybertools/radical.ensemblemd.
@@ -19,12 +23,14 @@ Point browser to http://radicalensemblemd.readthedocs.org/en/latest and follow t
 
 (Please read the whole paragraph before you start)
 
-Point browser to http://radicalensemblemd.readthedocs.org/en/latest and try to figure out how to run an ensemble (or "bag") of `misc.chksum` kernels with 128 members (or "tasks") on stampede. Each task should use an input file of size 10 kBytes (all input files can be identical). 
+Point browser to http://radicalensemblemd.readthedocs.org/en/latest and try to figure out how to run an ensemble (or "bag") of `misc.chksum` kernels with 128 members (or "tasks") on 128 cores on stampede. Each task should use an input file of size 10 kBytes (all input files can be identical). 
 Furthermore, figure out how you can generate an execution profile and enable it. Report whether you were successful and if yes, report the runtime of your ensemble and upload the profiling log as a Gist (https://gist.github.com/) and report the link. If you encounter problems, report them at https://github.com/radical-cybertools/radical.ensemblemd.
 
 ### 3. Scale Up Profiling
 
+(Please read the whole paragraph before you start)
 
+Use the same example from above and run it with 128, 256, 512 and 1024
 
 * General documentation review
   * 
