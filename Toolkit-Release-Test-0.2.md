@@ -25,13 +25,18 @@ Point browser to http://radicalensemblemd.readthedocs.org/en/latest and follow t
 
 Point your browser to http://radicalensemblemd.readthedocs.org/en/latest and try to figure out how to run an ensemble (or "bag") of `misc.chksum` kernels with 128 members (or "tasks") on 1 core on your local machine. Each task should use an input file of size 10 kBytes (all input files can be identical). Once you have succeeded with that, run the same ensemble on 128 cores on stampede.
 
-Before you start the two runs, figure out how you can generate an execution profile and enable it for both runs. Report whether you were successful and if yes, report the runtime of the two ensembles, upload the two profiling log as a Gists (https://gist.github.com/) and report the two links. If you encounter problems, report them at https://github.com/radical-cybertools/radical.ensemblemd and add the link to the ticket.
+Before you start the two runs, figure out how you can generate an execution profile and enable it for both runs. Report whether you were successful and if yes, report the runtime of the two ensembles, upload the two profiling log as a Gists (https://gist.github.com/) and report the two links. If you encounter problems, report them at https://github.com/radical-cybertools/radical.ensemblemd and add the link(s) to the ticket.
 
 ### 3. Scale-Up Profiling
 
 (Please read the whole paragraph before you start)
 
-Use the same example from above and run it with 128, 256, 512 and 1024 ensembles on 128 cores on stampede.
+Use the same example from above and run it with 128, 256, 512 and 1024 ensembles on 128 cores on stampede, again with profiling enabled. Upload the four resulting profiling log as a Gists (https://gist.github.com/) and report the two links in the spread sheet.  If you encounter problems, report them at https://github.com/radical-cybertools/radical.ensemblemd and add the link(s) to the ticket.
+
+### BELOW W.I.P 
+
+***
+
 
 * General documentation review
   * 
