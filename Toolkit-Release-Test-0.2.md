@@ -23,9 +23,11 @@ Point browser to http://radicalensemblemd.readthedocs.org/en/latest and follow t
 
 (Please read the whole paragraph before you start)
 
-Point your browser to http://radicalensemblemd.readthedocs.org/en/latest and try to figure out how to run an ensemble (or "bag") of `misc.chksum` kernels with 128 members (or "tasks") on 1 core on your local machine. Each task should use an input file of size 10 kBytes (all input files can be identical). Once you have succeeded with that, run the same ensemble on 128 cores on stampede.
+Point your browser to http://radicalensemblemd.readthedocs.org/en/latest and try to figure out how to run an ensemble (or "bag") of `misc.chksum` kernels with 128 members (or "tasks") on 1 core on your local machine. Each task should use an input file of size 10 kBytes [1] (all input files can be identical). Once you have succeeded with that, run the same ensemble on 128 cores on stampede.
 
 Before you start the two runs, figure out how you can generate an execution profile and enable it for both runs. Report whether you were successful and if yes, report the runtime of the two ensembles, upload the two profiling log as a Gists (https://gist.github.com/) and report the two links. If you encounter problems, report them at https://github.com/radical-cybertools/radical.ensemblemd and add the link(s) to the ticket.
+
+[1] You can create a 10 kB file with the following command: ``dd if=/dev/zero of=input.dat bs=10000 count=1``
 
 ### 3. Scale-Up Profiling
 
