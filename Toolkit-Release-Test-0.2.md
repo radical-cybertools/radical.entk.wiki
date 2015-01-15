@@ -67,23 +67,20 @@ Upload the resulting profiling logs as a Gists (https://gist.github.com/) and re
 
 ### 5. Replica Exchange (Vivek, Matteo)
 
-Locate the 'generic' Simulation-Analysis example in the documentation. Run it with the following configurations (profiling enabled):
+Locate the 'generic' Replica Exchange examples in the documentation. Run both of them with the following configurations (profiling enabled):
 
 locally (1 core):
 
- * cfg
- * cfg
- * cfg
- * cfg
- * cfg
+ * cycles=5, replicas=16
+ * cycles=5, replicas=32
+ * cycles=5, replicas=64
 
-stampede (128 cores):
+stampede (16-128 cores):
 
- * cfg
- * cfg
- * cfg
- * cfg
- * cfg
+ * cores=16,  cycles=5, replicas=32
+ * cores=32,  cycles=5, replicas=64
+ * cores=64,  cycles=5, replicas=128
+ * cores=128, cycles=5, replicas=256
 
 Upload the resulting profiling logs as a Gists (https://gist.github.com/) and report the links in the spread sheet.  If you encounter problems, report them at https://github.com/radical-cybertools/radical.ensemblemd and add the link(s) to the issue to the spreadsheet.
 
