@@ -65,13 +65,31 @@ stampede (128 cores):
 
 Upload the resulting profiling logs as a Gists (https://gist.github.com/) and report the links in the spread sheet.  If you encounter problems, report them at https://github.com/radical-cybertools/radical.ensemblemd and add the link(s) to the issue to the spreadsheet.
 
-
 ### 5. Replica Exchange (Vivek, Matteo)
 
 ### 6. AllPairs (Antons, Andre)
+
+Locate the 'generic' AllPairs example in the documentation. Run it with the following configurations (profiling enabled):
+
+locally (1 core):
+
+ * range
+ * range
+ * range
+ * range
+ * range
+
+stampede (128 cores):
+
+ * range
+ * range
+ * range
+ * range
+ * range
+
+Upload the resulting profiling logs as a Gists (https://gist.github.com/) and report the links in the spread sheet.  If you encounter problems, report them at https://github.com/radical-cybertools/radical.ensemblemd and add the link(s) to the issue to the spreadsheet.
 
 
 ## OTHER TASKS
 
 ### 7. Documentation Review (Shantenu)
-
