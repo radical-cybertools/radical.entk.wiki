@@ -94,19 +94,19 @@ Locate the 'generic' AllPairs example in the documentation. Run it with the foll
 
 locally (1 core):
 
- * cfg
- * cfg
- * cfg
- * cfg
- * cfg
+ * Num of Elements = 8
+ * Num of Elements = 11
+ * Num of Elements = 16
+ * Num of Elements = 22
+ * Num of Elements = 32
 
 stampede (128 cores):
 
- * cfg
- * cfg
- * cfg
- * cfg
- * cfg
+ * Num of Elements = 16
+ * Num of Elements = 22
+ * Num of Elements = 32
+ * Num of Elements = 45
+ * Num of Elements = 55
 
 Upload the resulting profiling logs as a Gists (https://gist.github.com/) and report the links in the spread sheet.  If you encounter problems, report them at https://github.com/radical-cybertools/radical.ensemblemd and add the link(s) to the issue to the spreadsheet.
 
