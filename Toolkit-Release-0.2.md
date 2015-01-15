@@ -38,8 +38,8 @@ Maturing of existing codebases and example fragments. Consistent documentation.
   CI Integration                                        | Ole   | DONE
   Finalize examples [1] [2] [3]                         | Ole   | DONE
   Finalize documentation [4]                            | Ole   | DONE
-  Finalize and document LSDMap/GROMACS use-case [7]     | Vivek | DONE 
-  Create / implement / document CoCo/Amber use-case [8] | Vivek | DONE 
+  Finalize and document LSDMap/GROMACS use-case [5]     | Vivek | DONE 
+  Create / implement / document CoCo/Amber use-case [6] | Vivek | DONE 
   Basic Performance Characterization                    | Ole   | Framework in place
 
 
@@ -49,8 +49,7 @@ Maturing of existing codebases and example fragments. Consistent documentation.
   * [4] http://radicalensemblemd.readthedocs.org/en/latest/library.html#simulationanalysisloop-pattern-api
   * [5] https://github.com/radical-cybertools/radical.ensemblemd/tree/master/usecases/extasy_gromacs_lsdmap
   * [6] https://github.com/radical-cybertools/radical.ensemblemd/tree/master/usecases/extasy_coco_amber
-  * [7] https://github.com/radical-cybertools/radical.ensemblemd/tree/usecase/grlsd/usecases/extasy_gromacs_lsdmap
-  * [8] https://github.com/radical-cybertools/radical.ensemblemd/tree/usecase/COAM/usecases/extasy_coco_amber
+  
 
 ### **All-Pairs**
 
