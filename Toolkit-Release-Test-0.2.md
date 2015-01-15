@@ -63,7 +63,7 @@ stampede (128 cores):
  * maxiterations=4, simulation_instances=256, analysis_instances=256
  * maxiterations=4, simulation_instances=512, analysis_instances=512
 
-Upload the resulting profiling log as a Gists (https://gist.github.com/) and report the links in the spread sheet.  If you encounter problems, report them at https://github.com/radical-cybertools/radical.ensemblemd and add the link(s) to the issue to the spreadsheet.
+Upload the resulting profiling logs as a Gists (https://gist.github.com/) and report the links in the spread sheet.  If you encounter problems, report them at https://github.com/radical-cybertools/radical.ensemblemd and add the link(s) to the issue to the spreadsheet.
 
 
 ### 5. Replica Exchange (Vivek, Matteo)
