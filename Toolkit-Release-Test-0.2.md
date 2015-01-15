@@ -9,6 +9,10 @@ The aim of the all-hands testing is to assert that (a) EnsembleMD is working cor
 * Questions are exclusively asked via the mailing-list: https://groups.google.com/forum/#!forum/ensemblemd-users
 * Log files and profiling outputs are exclusively stored as GitHub Gists (gist.github.com). Links to Gists are added to the Google Doc. 
 
+## GENERAL TESTING
+
+***
+
 ### Preparation 
 
 Open the spreadsheet in Google Docs (https://docs.google.com/spreadsheets/d/1N9UUo_t5rbrgyo7mGDtQg1pFajUS2_62zAUsACEqP-Y), right-click on the tab called "TEMPLATE" at the bottom and select "Duplicate". Rename the tab to your name.  
@@ -37,7 +41,9 @@ Before you start the two runs, figure out how you can generate an execution prof
 
 Use the same example from above and run it with 128, 256, 512 and 1024 ensembles on 128 cores on stampede, again with profiling enabled. Upload the four resulting profiling log as a Gists (https://gist.github.com/) and report the two links in the spread sheet.  If you encounter problems, report them at https://github.com/radical-cybertools/radical.ensemblemd and add the link(s) to the ticket.
 
-### PATERN-SPECIFIC TESTING BELOW 
+## PATERN-SPECIFIC TESTING BELOW 
+
+***
 
 ### Simulation-Analysis (Giannis, Mark)
 
@@ -46,21 +52,7 @@ Use the same example from above and run it with 128, 256, 512 and 1024 ensembles
 ### AllPairs (Antons, Andre)
 
 
-* General documentation review
-  * 
+## OTHER TASKS
 
-* Pipeline Pattern [?]
-  * Documentation
-  * Example(s) run locally and on Stampede
+### Documentation Review (Shantenu)
 
-* Simulation-Analysis-Patterns [?]
-  * Documentation
-  * Example(s) run locally and on Stampede
-
-* RepEx-Patterns [?]
-  * Documentation
-  * Example(s) run locally and on Stampede
-
-* All-Pairs-Patterns [?]
-  * Documentation
-  * Example(s) run locally and on Stampede
