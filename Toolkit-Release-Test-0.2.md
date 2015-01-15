@@ -45,14 +45,14 @@ Use the same example from above and run it with 128, 256, 512 and 1024 ensembles
 
 ***
 
-### Simulation-Analysis (Giannis, Mark)
+### 4. Simulation-Analysis (Giannis, Mark)
 
-### Replica Exchange (Vivek, Matteo)
+### 5. Replica Exchange (Vivek, Matteo)
 
-### AllPairs (Antons, Andre)
+### 6. AllPairs (Antons, Andre)
 
 
 ## OTHER TASKS
 
-### Documentation Review (Shantenu)
+### 7. Documentation Review (Shantenu)
 
