@@ -90,7 +90,7 @@ Upload the resulting profiling logs as a Gists (https://gist.github.com/) and re
 
 ### 6. AllPairs (Antons, Andre)
 
-Locate the 'generic' ReplicaExchange example in the documentation. Run it with the following configurations (profiling enabled):
+Locate the 'generic' AllPairs example in the documentation. Run it with the following configurations (profiling enabled):
 
 locally (1 core):
 
