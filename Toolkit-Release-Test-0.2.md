@@ -37,9 +37,13 @@ Before you start the two runs, figure out how you can generate an execution prof
 
 Use the same example from above and run it with 128, 256, 512 and 1024 ensembles on 128 cores on stampede, again with profiling enabled. Upload the four resulting profiling log as a Gists (https://gist.github.com/) and report the two links in the spread sheet.  If you encounter problems, report them at https://github.com/radical-cybertools/radical.ensemblemd and add the link(s) to the ticket.
 
-### BELOW W.I.P 
+### PATERN-SPECIFIC TESTING BELOW 
 
-***
+### Simulation-Analysis (Giannis, Mark)
+
+### Replica Exchange (Vivek, Matteo)
+
+### AllPairs (Antons, Andre)
 
 
 * General documentation review
