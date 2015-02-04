@@ -5,13 +5,15 @@
 
 # Release Planning
 
-Release                                               | Release Date   | Status   | Git Tag
-------------------------------------------------------|----------------|----------|--------
-[EnsembleMD Toolkit 0.1](Toolkit-Release-0.1) | ~ November 1st | Released | [0.1](https://github.com/radical-cybertools/radical.ensemblemd/tree/0.1)
-[EnsembleMD Toolkit 0.2](Toolkit-Release-0.2)  | ~ January 16th  | WIP
-[EnsembleMD Toolkit 0.2 TESTING](Toolkit-Release-Test-0.2)  | ~ January 16th  | WIP
-[EnsembleMD Toolkit 0.3](Toolkit-Release-0.3) | ~ February 31st | x
-[EnsembleMD Toolkit 0.4](Toolkit-Release-0.4) | ~ April 31st    | x
+Release                                               | Planned Release Date | Release Data | Status   | Git Tag
+------------------------------------------------------|----------------------|--------------|----------|--------
+[EnsembleMD Toolkit 0.1](Toolkit-Release-0.1)         | November 1st         | Nov. 11th    | Released | [0.1](https://github.com/radical-cybertools/radical.ensemblemd/tree/0.1)
+[EnsembleMD Toolkit 0.2](Toolkit-Release-0.2)         | ~ January 16th       | Feb. 4th     | Release  | [0.2](https://github.com/radical-cybertools/radical.ensemblemd/tree/0.2)
+[EnsembleMD Toolkit 0.2 TESTING](Toolkit-Release-Test-0.2)  | -              |              | Complete | 
+[EnsembleMD Toolkit 0.3](Toolkit-Release-0.3) | ~ March 6th | -              | WIP          |          | [0.3](https://github.com/radical-cybertools/radical.ensemblemd/tree/0.3)
+[EnsembleMD Toolkit 0.3 TESTING](Toolkit-Release-Test-0.3)  | -              | -            | -        | 
+[EnsembleMD Toolkit 0.4](Toolkit-Release-0.4) | ~ March 6th | -              | -            | -        | [0.4](https://github.com/radical-cybertools/radical.ensemblemd/tree/0.4)
+[EnsembleMD Toolkit 0.4 TESTING](Toolkit-Release-Test-0.4)  | -              | -            | -        | 
 
 # Other Documents
 
