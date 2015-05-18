@@ -3,6 +3,10 @@
 * End-user documentation can be found at http://radicalensemblemd.readthedocs.org/en/latest/
 * [Use-Cases and Proof-of-Concepts](Use-Cases-and-Proof-Of-Concepts)
 
+# Performance Data
+
+* Our [workspace for performance data collection and analysis](Performance)
+
 # Release Planning
 
 Release                                               | Planned Release Date | Release Data | Status   | Git Tag
