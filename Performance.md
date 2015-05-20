@@ -40,4 +40,8 @@ Each simulation done with 1 core each. Analysis phase performed over all cores(=
 
 ![](https://github.com/radical-cybertools/radical.ensemblemd/blob/devel/performance/simanalysis/sim_ana_zero_workload_results_local.png)
 
+The above graph shows the simulation-analysis pattern executing 1 .. 64 'idle' (0 sec simulation + 0 sec analysis) workloads  on 1, 2, 4 and 8 cores.
+
 ![](https://github.com/radical-cybertools/radical.ensemblemd/blob/devel/performance/simanalysis/sim_ana_10sec_workload_results_local.png)
+
+The above graph shows the simulation-analysis pattern executing 1 .. 64 '10 second' (10 sec simulation + 10 sec analysis) workloads  on 1, 2, 4 and 8 cores.
