@@ -8,3 +8,32 @@ Generated via [trestles-enmd-vs-repex.py](https://github.com/radical-cybertools/
 
 ![](https://github.com/radical-cybertools/radical.ensemblemd/blob/devel/performance/repex/trestles-variable-pilots-variable-replicas.png)
 Generated via [trestles-variable-pilots-variable-replicas.py](https://github.com/radical-cybertools/radical.ensemblemd/blob/devel/performance/repex/trestles-variable-pilots-variable-replicas.py)
+
+# Simulation-Analysis
+
+![](https://github.com/radical-cybertools/ExTASY/blob/devel/plots/March/enmd_grlsd_stampede_cores_vsnumberofconfigs_tsteps-300k/figure.png)
+
+```
+X-axis: x/y where x is the pilot size, y is the number of compute units
+In this experiment, each compute unit performs one simulation. Hence, y is also the number of simulations.
+Y-axis: Execution time (seconds)
+
+Blue bars: simulation phase
+Green bars: analysis phase
+
+Each simulation done with 2 cores each. Analysis phase performed over all cores(=N).
+```
+
+![](https://github.com/radical-cybertools/ExTASY/blob/devel/plots/March/enmd_coam_stampede_vilin_tsteps-50000/figure.png)
+
+```
+X-axis: x/y/z where x is the pilot size, y is the number of compute units, z is the number of ensemble members 
+In this experiment, the 'z' ensemble members are divided over the 'y' compute units for simulation.
+y1-axis: Execution time for individual phases(seconds)
+y2-axis: Total execution time for both phases
+
+Blue bars: simulation phase
+Green bars: analysis phase
+
+Each simulation done with 1 core each. Analysis phase performed over all cores(=N).
+```
