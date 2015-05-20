@@ -50,6 +50,12 @@ The above graph shows the simulation-analysis pattern executing 1 .. 64 '10 seco
 
 ![](https://github.com/radical-cybertools/radical.ensemblemd/blob/devel/performance/allpairs/run_2015-05-19.png)
 
+Generated via [run_2015-05-19.py](https://github.com/radical-cybertools/radical.ensemblemd/blob/devel/performance/allpairs/run_2015-05-19.py)
+
 ![](https://github.com/radical-cybertools/radical.ensemblemd/blob/devel/performance/allpairs/run_042215.png)
 
+Generated via [run_042215.py](https://github.com/radical-cybertools/radical.ensemblemd/blob/devel/performance/allpairs/run_042215.py)
+
 ![](https://github.com/radical-cybertools/radical.ensemblemd/blob/devel/performance/allpairs/run2.png)
+
+Generated via [run2.py](https://github.com/radical-cybertools/radical.ensemblemd/blob/devel/performance/allpairs/run2.py)
