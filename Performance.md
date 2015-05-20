@@ -37,3 +37,7 @@ Green bars: analysis phase
 
 Each simulation done with 1 core each. Analysis phase performed over all cores(=N).
 ```
+
+![](https://github.com/radical-cybertools/radical.ensemblemd/blob/devel/performance/simanalysis/sim_ana_zero_workload_results_local.png)
+
+![](https://github.com/radical-cybertools/radical.ensemblemd/blob/devel/performance/simanalysis/sim_ana_10sec_workload_results_local.png)
