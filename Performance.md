@@ -45,3 +45,11 @@ The above graph shows the simulation-analysis pattern executing 1 .. 64 'idle' (
 ![](https://github.com/radical-cybertools/radical.ensemblemd/blob/devel/performance/simanalysis/sim_ana_10sec_workload_results_local.png)
 
 The above graph shows the simulation-analysis pattern executing 1 .. 64 '10 second' (10 sec simulation + 10 sec analysis) workloads  on 1, 2, 4 and 8 cores.
+
+# AllPairs
+
+![](https://github.com/radical-cybertools/radical.ensemblemd/blob/devel/performance/allpairs/run_2015-05-19.png)
+
+![](https://github.com/radical-cybertools/radical.ensemblemd/blob/devel/performance/allpairs/run_042215.png)
+
+![](https://github.com/radical-cybertools/radical.ensemblemd/blob/devel/performance/allpairs/run2.png)
