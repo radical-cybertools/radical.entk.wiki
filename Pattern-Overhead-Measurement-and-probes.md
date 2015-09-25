@@ -38,4 +38,5 @@ enmd_pattern_overhead_probe: done
 
 
 Enmd overhead = (wait-start) + (done-resume)
+
 RP overhead = (resume-wait) - execution time - data movement
