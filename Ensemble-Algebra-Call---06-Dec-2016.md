@@ -44,3 +44,10 @@ Todos
 * Keep going bigger with MSM experiments.
 * Investigate how to design and implement a) resource adaptivity experiments and b) convergence vs walltime experiments
 * Reiterate on adaptivity and experiment section, rest might be more straightforward to write.
+
+
+Meeting notes
+-------------
+
+* Will be debugging error in EE usecase with Michael
+* Look into the MSM papers to check whether the results we got are expected
