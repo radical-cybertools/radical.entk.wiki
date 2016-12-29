@@ -12,10 +12,10 @@ Need to be able to provide a software analysis of the toolkit:
 
 ## TODOs
 
-* Architecture diagram [Image](https://docs.google.com/a/scarletmail.rutgers.edu/drawings/d/13CnI6W3vea_oJuk-0glbdgzWr2Opw1ZS2xqub7mCW4w/edit?usp=sharing) [28 Dec 2016]
+* Architecture diagram [Image](https://docs.google.com/drawings/d/13CnI6W3vea_oJuk-0glbdgzWr2Opw1ZS2xqub7mCW4w/edit?usp=sharing) [28 Dec 2016]
 * Come up with a draft communication diagram [28 Dec 2016]
     * [Class diagram](https://drive.google.com/file/d/0Bwzz1oGfwCkaNG9kYXdWaTlqc00/view?usp=sharing) (sufficient, not complete)
-    * [Allocation/Deallocation](https://drive.google.com/open?id=0Bwzz1oGfwCkaQmpPU21Hek9Zd1E) 
-    * [Execution](https://drive.google.com/open?id=0Bwzz1oGfwCkaTGdaejFwZ3E5X00) 
+    * [Allocation/Deallocation](https://drive.google.com/file/d/0Bwzz1oGfwCkaQmpPU21Hek9Zd1E/view?usp=sharing) 
+    * [Execution](https://drive.google.com/file/d/0Bwzz1oGfwCkaTGdaejFwZ3E5X00/view?usp=sharing) 
 * Identify events and derive a state model [TBD]
 * Reading: Arch design, object-oriented design, distributed systems arch (Ian sommerville -9th ed) [28 Dec 2016]
