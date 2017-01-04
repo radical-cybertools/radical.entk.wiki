@@ -25,4 +25,4 @@ Consistent specification in ExecutionPattern
     * [Execution](https://drive.google.com/file/d/0Bwzz1oGfwCkaMnN2ZEhfUmlMa1U/view?usp=sharing) 
 * Identify events and derive a state model [TBD]
     * Some notes about ExecutionPattern entities and states [Image](https://drive.google.com/file/d/0Bwzz1oGfwCkacE9jZkRPRHV6ZFU/view?usp=sharing)
-* Reading: Chapters ~~2~~, 14, 15, 16, 21 (DISTRIBUTED SYSTEMS: Concepts and Design - George Coulouris)
+* Reading: Chapters ~~2, 14~~, 15, 16, 21 (DISTRIBUTED SYSTEMS: Concepts and Design - George Coulouris)
