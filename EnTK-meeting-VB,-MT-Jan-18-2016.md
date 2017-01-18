@@ -8,7 +8,7 @@
 
 * Can we support DAGs? Can we show/prove DAG properties? 
 * The application could be cyclic - so cannot strictly bind to DAG approaches.
-* How do we store above objects? JSON? [JSON-LD](http://json-ld.org/spec/latest/json-ld/#design-goals-and-rationale) (need to investigate more)?
+* How do we store above objects? J3D Matrix? JSON? [JSON-LD](http://json-ld.org/spec/latest/json-ld/#design-goals-and-rationale) (need to investigate more)?
 
 
 ## TODOs
