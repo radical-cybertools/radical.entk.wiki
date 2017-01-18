@@ -5,6 +5,10 @@
 * EnTK application = set of (individually) iterating pipelines
 * EnTK pipeline = sequence of stages
 * EnTK stage = set of tasks to be executed
+* [Image](https://drive.google.com/file/d/0Bwzz1oGfwCkaRTc4b1E3UDd1amM/view?usp=sharing)
+
+
+## Discuss
 
 * Can we support DAGs? Can we show/prove DAG properties? 
 * The application could be cyclic - so cannot strictly bind to DAG approaches.
