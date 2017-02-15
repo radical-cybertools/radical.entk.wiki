@@ -7,7 +7,7 @@
 
 ## Comments
 
-* Plots are in line with what was expected: total tasks (=tasks*stages*pipelines) that can be held in memory at any time seems to be 1M
+* Plots are in line with what was expected: total tasks (=tasks x stages x pipelines) that can be held in memory at any time seems to be 1M
 * This can be increased my offloading some of the tasks to disk (e.g. finished tasks), but this is for later.
 
 ## HPC-workflows activity
