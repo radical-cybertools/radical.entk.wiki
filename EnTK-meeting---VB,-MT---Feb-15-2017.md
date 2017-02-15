@@ -13,8 +13,8 @@
 ## HPC-workflows activity
 
 * Send out design document to PSU [Done - 08 Feb 2017]
-* Add adjoint simulations to current workflow [~11 Feb 2017~][18 Feb 2017]
-* Titan: Compile binaries and run current workflow [~10 Feb 2017~][19 Feb 2017]
+* Add adjoint simulations to current workflow [~~11 Feb 2017~~][18 Feb 2017]
+* Titan: Compile binaries and run current workflow [~~10 Feb 2017~~][19 Feb 2017]
 
 ## TODOs
 
