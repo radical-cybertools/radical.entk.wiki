@@ -6,13 +6,27 @@
 
 ## Current actions
 
-* Explore matrix/data structure(DS) population methods. Consider worst case:
+* Explore matrix/data structure(DS) population methods. Consider the worst case:
     * heterogeneous pipelines, stages, tasks 
     * all determined at runtime
 * Explore matrix/DS traversal methods
 * Look into failure models
 
-## Discussion
+## Discussion points
+
+* Current DS: Set of lists of sets 
+* In the worst and average case:
+    * adding a new pipeline to the pipeline set = O(1) (http://stackoverflow.com/questions/3949310/how-is-set-implemented)
+    * **appending** a new stage the stage list = O(1) (https://wiki.python.org/moin/TimeComplexity)
+    * adding a new task to the task set = O(1)
+
+* In worst and average case, the number of data "slots" of the DS to be filled = **Number of pipelines * Number of stages per pipeline * Number of tasks per stage per pipeline** (this is really the total number of tasks in the application). This is the minimum number of operations we need to do.
+
+* Size of the DS depends on the objects/values in these data "slots" that represent tasks. In most cases, although the total number of tasks can be huge, the number of unique tasks is small, i.e. many tasks are likely to have the same description. One goal is to take advantage of this information.
+    * Idea: In addition to our DS, we have a dictionary that holds unique task descriptions. Upon creation of a task object by the user, the object is compared to see if it already exists in our dictionary. If false, 1) it is assigned a *uid* and added to the dictionary along with its *uid* and 2) the *uid* is assigned to the appropriate "slot" in the DS. If true, 1) the correct *uid* is determined by seeking into the dictionary and 2) the *uid* is assigned to the appropriate "slot" in the DS.
+    * Reason/advantage: Saving the task objects directly in the DS can make it quite data-heavy. If the task object is about 10KB, 10^6 task objects is ~1GB (which is what we saw in our earlier plots where the memory consumption reached 1.5GB). Using alphanumeric uids (~62 possibilities) as reference to unique task objects, 10^6 unique objects can be represented uids with 4 characters. With 5 characters, we can represent 9.2*10^8 unique objects. In most cases, number of unique objects will be maximum O(10). This will drastically bring the size of the DS down (even though we have an extra dictionary). 
+    * Note: The above point discussed the advantage mostly in terms of the permutations. In terms of the memory itself: The size of the DS now = **Number of pipelines * Number of stages per pipeline * Number of tasks per stage per pipeline * size of the uids** or **Total number of task objects * size of the uids**. If the size of the DS is limited to 1GB and size of the (5-char) uids is 40 B, the number of task objects is ~ 2.5*10^7.
+
 
 ## Floating ideas
 
