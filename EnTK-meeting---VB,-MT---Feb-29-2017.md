@@ -27,6 +27,9 @@
     * Reason/advantage: Saving the task objects directly in the DS can make it quite data-heavy. If the task object is about 10KB, 10^6 task objects is ~1GB (which is what we saw in our earlier plots where the memory consumption reached 1.5GB). Using alphanumeric uids (~62 possibilities) as reference to unique task objects, 10^6 unique objects can be represented uids with 4 characters. With 5 characters, we can represent 9.2*10^8 unique objects. In most cases, number of unique objects will be maximum O(10). This will drastically bring the size of the DS down (even though we have an extra dictionary). 
     * Note: The above point discussed the advantage mostly in terms of permutations. In terms of the memory: The size of the DS = **Number of pipelines * Number of stages per pipeline * Number of tasks per stage per pipeline * size of the uids** or **Total number of task objects * size of the uids**. If the size of the DS is limited to 1GB and size of the (5-char) uids is 40 B, the number of task objects is ~ 2.5*10^7.
 
+* Plots using references as objects: [Plots](https://github.com/vivek-bala/radical.entk-0.6/tree/master/tests/cpu_memory/separate_data_references)
+
+* Plots using tasks as objects(subset of the previous 2D, 3D plots): [Plots](https://github.com/vivek-bala/radical.entk-0.6/tree/master/tests/cpu_memory/separate_data_objects)
 
 ## Floating ideas
 
@@ -58,6 +61,6 @@
 * [Allocation/Deallocation](https://drive.google.com/file/d/0Bwzz1oGfwCkaelNkdl9pYmUzTVk/view?usp=sharing) 
 * [Execution](https://drive.google.com/file/d/0Bwzz1oGfwCkaMnN2ZEhfUmlMa1U/view?usp=sharing)
 * [Architecture diagram](https://docs.google.com/drawings/d/13CnI6W3vea_oJuk-0glbdgzWr2Opw1ZS2xqub7mCW4w/edit?usp=sharing) 
-* Graphs - [2D plots](https://github.com/vivek-bala/radical.entk-0.6/tree/master/tests/cpu_memory/plots-2D), [3D plots](https://github.com/vivek-bala/radical.entk-0.6/tree/master/tests/cpu_memory/plots-3D)
+* Graphs - [2D plots](https://github.com/vivek-bala/radical.entk-0.6/tree/master/tests/cpu_memory/all_data_objects/plots-2D), [3D plots](https://github.com/vivek-bala/radical.entk-0.6/tree/master/tests/cpu_memory/all_data_objects/plots-3D)
 * Raw data, plotting script (ipynb) - [Link](https://github.com/vivek-bala/radical.entk-0.6/tree/master/tests/cpu_memory)
 * Software design idea - [Fig](https://drive.google.com/file/d/0Bwzz1oGfwCkaSTRYSF8wT2xKZWs/view?usp=sharing)
