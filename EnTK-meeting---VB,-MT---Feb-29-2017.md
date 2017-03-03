@@ -53,6 +53,7 @@
 
 * Chapters ~~2, 14, 15, 16~~, 21 (DISTRIBUTED SYSTEMS: Concepts and Design - George Coulouris)
 * Principles of Model Checking
+* Failue modes and effect anaylsis
 
 ## Related files/documents
 
