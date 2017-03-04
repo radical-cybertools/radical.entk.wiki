@@ -35,9 +35,7 @@
     * Reason/advantage: Saving the task objects directly in the DS can make it quite data-heavy. If the task object is about 10KB, 10^6 task objects is ~1GB (which is what we saw in our earlier plots where the memory consumption reached 1.5GB). Using alphanumeric uids (~62 possibilities) as reference to unique task objects, 10^6 unique objects can be represented uids with 4 characters. With 5 characters, we can represent 9.2*10^8 unique objects. In most cases, number of unique objects will be maximum O(10). This will drastically bring the size of the DS down (even though we have an extra dictionary). 
     * Note: The above point discussed the advantage mostly in terms of permutations. In terms of the memory: The size of the DS = **Number of pipelines * Number of stages per pipeline * Number of tasks per stage per pipeline * size of the uids** or **Total number of task objects * size of the uids**. If the size of the DS is limited to 1GB and size of the (5-char) uids is 40 B, the number of task objects is ~ 2.5*10^7.
 
-* Plots using references as objects: [Plots](https://github.com/vivek-bala/radical.entk-0.6/tree/master/tests/cpu_memory/separate_data_references)
-
-* Plots using tasks as objects(subset of the previous 2D, 3D plots): [Plots](https://github.com/vivek-bala/radical.entk-0.6/tree/master/tests/cpu_memory/separate_data_objects)
+* Plots comparing cpu and memory consumption of using references vs task objects: [Task variation](https://github.com/vivek-bala/radical.entk-0.6/blob/master/tests/cpu_memory/compare_performance_objects_vs_references/plot_comparison_task_variation.pdf), [Stage variation](https://github.com/vivek-bala/radical.entk-0.6/blob/master/tests/cpu_memory/compare_performance_objects_vs_references/plot_comparison_stage_variation.pdf), [Pipeline variation](https://github.com/vivek-bala/radical.entk-0.6/blob/master/tests/cpu_memory/compare_performance_objects_vs_references/plot_comparison_pipelines_variation.pdf)
 
 ## Floating ideas
 
