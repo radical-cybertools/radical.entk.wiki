@@ -1,16 +1,20 @@
 # EnTK meeting - VB, MT - Mar 03 2017
 
-## New actions
+## Notes
 
-* DS, dictionary table needs to be created on the fly since we don't need the entire DS in memory all the time. (!)
-* The objects need to parsed by some thread/process that (algorithmically) creates the segment of the DS that needs to be executed next.
+* The objects need to be parsed by some thread/process that (algorithmically) creates the segment of the DS that needs to be executed next.
 * The objects need to have a specific representational format. Once we define this, we do not need to worry about how the user writes/loads this as long as the format is met.
-* Callbacks and message queues might help in adaptive/dynamic applications - task objects depend on output of some intermediate results.
-* Need to think as a programmer what another programmer needs -- META programming!
-* Look into callback programming model, message queueing programming models, DSLs -- pros and cons, do they answer the same questions.
-* Compact/zip representation of the matrix
-* What happens if there 1 pipeline with 1 stage (1 task), user waits for its result. Then decides to start N pipelines (of stages of tasks) based on the output/result.
-* If we have the entire state model, we can save the execution pattern of the application and even replay/animate it!
+* Callbacks and/or message queues might help in adaptive/dynamic applications, when task objects depend on output of some intermediate results.
+* Need to think as a programmer what another programmer needs: How is the execution of a pipeline of stages or tasks programmed?
+* Look into programming models with callback, message queuing, DSLs: What are the pros and cons? Do they answer the same questions?
+* (Compact) representation of the matrix
+* What happens if there 1 pipeline with 1 stage and 1 task and the user waits for its result to decide whether to start N pipelines (of stages of tasks) based on the output of the first task?
+* If we have the state model + time stamps, we can save the execution pattern of the application and even replay/animate it!
+
+## New Actions
+
+* DS, dictionary table needs to be created on the fly since we don't need the entire DS in memory all the time.
+* Look into programming models with callback, message queuing, DSLs: What are the pros and cons? Do they answer the same questions?
 
 ## Current actions
 
