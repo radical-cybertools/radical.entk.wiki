@@ -1,6 +1,11 @@
 ## New actions
 
-[TBD]
+* One queue for each populator and updater. Introduce helper function that moves tasks between the two queues.
+* Understand state vs stateless architectures
+* All operations need to be atomic. This is needed for robustness. Failure analysis needs to be studied as part of the design, otherwise it will lead to inevitable redesign. E.g. what it tasks are populated into the queue but the state of the tasks is not flipped.
+* Given the GIL in python, when is multi-threading acceptable?
+* Make sure workload is always passed by reference - this is mandatory to keep memory footprinted down
+* Reading - Headfirst OOA&D
 
 ## Current actions
 
