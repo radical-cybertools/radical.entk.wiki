@@ -1,5 +1,8 @@
 ## Current actions
 
+* [Class diagram](https://drive.google.com/file/d/0Bwzz1oGfwCkaTldqSjFscjFoQ1E/view?usp=sharing)
+* [Execution sequence](https://drive.google.com/file/d/0Bwzz1oGfwCkaVWJJVTVJdUNKVTg/view?usp=sharing)
+
 * Changes in the design [Done]
     * One queue for each populator and updater 
     * Introduce helper function that moves tasks between the two queues.
