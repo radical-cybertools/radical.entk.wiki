@@ -1,3 +1,17 @@
+## New actions
+
+
+* Derive state model - unscheduled, scheduled and done?
+* Determine stateless and stateful entities
+* Implement atomicity of all the operations - try-exception-finally. Rollback on exception
+* Iterate on the sequence diagram
+* Derive exception diagram
+* Create unit test and run it for every function
+* Check literature for fault tolerant systems and their documentation.
+* Reliability and crash consistency problem
+
+
+
 ## Current actions
 
 * [Class diagram](https://drive.google.com/file/d/0Bwzz1oGfwCkaTldqSjFscjFoQ1E/view?usp=sharing)
