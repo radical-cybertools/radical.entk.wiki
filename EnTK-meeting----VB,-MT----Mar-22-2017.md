@@ -2,7 +2,10 @@
 
 ## New actions
 
-
+* Iterate on the state diagram - flowchart + states side-by-side
+* Appmanager interfaces with two queues; Workload manager interfaces with these two queues
+* Workload contains a set of tasks that can be executed concurrently
+* Some more design and code refinement in terms of OOD
 
 ## Current actions
 
