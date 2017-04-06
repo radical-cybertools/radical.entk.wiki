@@ -1,5 +1,14 @@
 # EnTK meeting -- VB, MT -- Apr 06 2017
 
+## New actions
+
+* Complete iteration of the state model - High
+    * Create flowchart for appmanager as well.
+    * Discuss final states of the objects
+* Stateful vs stateless entities with examples - High
+* Measure mem+time curve with characters in the path
+* Performance of N random accesses after the storing the paths
+
 ## Current actions
 
 * Flowcharts and state transitions [enqueuer](https://docs.google.com/drawings/d/1ELS0yCtjaCKnofas-0il8TtzaK1IuI6DaGCHrtC9LXI/edit?usp=sharing), [helper](https://docs.google.com/drawings/d/1yAP7wl1T1hHhQOu-BGjoGWTlgvWckYdGmLd3Lj5kILg/edit?usp=sharing), [dequeuer](https://docs.google.com/drawings/d/1fkOACdviNtzVIrZOihGWEVnCZGfQcVBq7yQdv0pMnW0/edit?usp=sharing)
