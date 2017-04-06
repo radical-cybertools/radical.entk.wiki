@@ -7,7 +7,7 @@
 * Discussion regarding DBs!
     * I see two possible requirements for a DB: 1) as part of EnTK design for bookkeeping. 2) princeton usecase. 
     * Path bookeeping in EnTK: I did some initial testing on how much the current simple in-memory dictionary approach to store task path performs. See [this](https://github.com/vivek-bala/radical.entk-0.6/blob/feature/define_states/design_helpers/bookkeeper/plotme.ipynb). 
-    * There are two things that need to be "kept" in our "book": 1) pipeline, stage and task states, 2) path to task directories. Both of which are write-once-read-many (WORM) data. We need to discuss whether this should be in memory or in DB. 
+    * There are two things that need to be "kept" in our "book": 1) pipeline, stage and task states, 2) path to task directories. Both of which are write-once-read-many (WORM) data. We need to discuss whether this should be in memory or in a separate (hosted) DB. 
     * DB requirement in Princeton usecase: They store the 1) path to the data (say raw or synthetic data) that needs to be used by a task 2) its corresponding parameters 3) path to other data that the task might need 4) status on whether the data has been consumed. They have also used in their original simpy to report whether that status succeeded or failed but they will not need that after entk integration.
 * Derive exception diagram
 * Check literature for fault tolerant systems and their documentation.
