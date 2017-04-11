@@ -1,5 +1,17 @@
 # EnTK meeting -- VB, MT -- Apr 06 2017
 
+## New actions
+
+* Add state diagram along with flowchart
+    * Towards sequence diagram, class diagram
+    * Towards architecture, prototype
+* Add q size and memory consumption to the throughput plot
+* Repeat experiments to get average, error bars
+* Check out how hyperthreading is working with python queues
+* Goal is to a) have push rate = pop rate and b) when pop is blocked due to overflow at emanager, find the maximum queue size possible
+    * Check how/when the python queue caps / handles overflow
+* First draft of SRS
+
 ## Current actions
 
 * Complete iteration of the state model - High
