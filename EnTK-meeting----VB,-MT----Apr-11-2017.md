@@ -4,7 +4,7 @@
 
 * Complete iteration of the state model - High
     * Create flowchart for appmanager as well.
-    * Discuss final states of the objects (pending)
+    * Discuss final states of the objects (pending in flowchart)
     * [Link](https://docs.google.com/drawings/d/1LN2JJcBhK4OKq63OFvL7k1i8jp5nHeMnx74LQa-mmVs/edit?usp=sharing)
 * Stateful vs stateless entities with examples - High
     * Stateful entity: Pipeline, Stage, Task
