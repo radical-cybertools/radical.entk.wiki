@@ -1,0 +1,81 @@
+# EnTK meeting -- VB, MT -- Apr 18 2017
+
+## Current actions
+
+* Add q size and memory consumption to the throughput plot 
+    * Plots discussed were for incorrect data type - a string was used (instead of a EnTK Task) as the data that was pushed and pulled
+    * Fixed plots: [Link](https://github.com/vivek-bala/radical.entk-0.6/blob/test/threading_throughput/design_helpers/procs_throughput/analyzer.ipynb) 
+    * Repeat experiments to get average, error bars: The plots were getting too crowded so avoided this for now. Can individually check for each trial and verify similarity.
+* First draft of SRS
+* Add state diagram along with flowchart [Pending]
+    * Towards sequence diagram, class diagram
+    * Towards architecture, prototype
+* Check out how hyperthreading is working with python queues [Pending]
+* Goal is to a) have push rate = pop rate and b) when pop is blocked due to overflow at emanager, find the maximum queue size possible
+    * Check how/when the python queue caps / handles overflow
+
+
+## Previous work
+
+* Complete iteration of the state model - High
+    * Create flowchart for appmanager as well.
+    * Discuss final states of the objects (pending in flowchart)
+    * [Link](https://docs.google.com/drawings/d/1LN2JJcBhK4OKq63OFvL7k1i8jp5nHeMnx74LQa-mmVs/edit?usp=sharing)
+* Stateful vs stateless entities with examples - High
+    * Stateful entity: Pipeline, Stage, Task
+    * Stateless entity: Enqueuer, Dequeuer, Helper/Emanager threads, AppManager. If threads fail, new threads are started in their place since the stateful entities are still in memory. If AppManager crashes, the state of stateful entities has to be restored from some backup (on FS or DB).
+* Follow up tests on the bookkeeper [Link](https://github.com/vivek-bala/radical.entk-0.6/blob/master/design_helpers/bookkeeper/plotme.ipynb)
+    * Measure mem+time curve with characters in the path
+    * Performance of N random accesses after the storing the paths
+* Testing the task throughput when using processes (Pusher/Enqueuer, Puller/Dequeuer) [Link](https://github.com/vivek-bala/radical.entk-0.6/blob/master/design_helpers/procs_throughput/analyzer.ipynb)
+    * Box 5: Varying number of pusher procs, constant number of puller procs (1) and number queues
+    * Box 6: Varying number of puller procs, constant number of pusher procs and number queues
+    * Box 7: Varying number of pusher procs, constant number of puller procs (2) and number queues
+    * Box 8: Number of queues = number of puller procs = number of pusher procs
+* Flowcharts and state transitions [enqueuer](https://docs.google.com/drawings/d/1ELS0yCtjaCKnofas-0il8TtzaK1IuI6DaGCHrtC9LXI/edit?usp=sharing), [helper](https://docs.google.com/drawings/d/1yAP7wl1T1hHhQOu-BGjoGWTlgvWckYdGmLd3Lj5kILg/edit?usp=sharing), [dequeuer](https://docs.google.com/drawings/d/1fkOACdviNtzVIrZOihGWEVnCZGfQcVBq7yQdv0pMnW0/edit?usp=sharing)
+    * Reference: [Proposed Objects](https://docs.google.com/drawings/d/1EQegCyipGnMoCPgrxkQGtcfXcfAU0ntKY1SDmPJd-K8/edit?usp=sharing)
+* Discussion regarding DBs!
+* Derive exception diagram
+* Check literature for fault tolerant systems and their documentation.
+* Reliability and crash consistency problem
+* [Class diagram](https://github.com/vivek-bala/radical.entk-0.6/blob/master/docs/UML/class_diagram.png)
+* Iterate on the sequence diagram [DONE]
+    * [Execution sequence](https://github.com/vivek-bala/radical.entk-0.6/blob/master/docs/UML/sequence_diagram.png)
+* Derive state model - unscheduled, scheduled, executing and done [DONE]
+    * [State diagram](https://github.com/vivek-bala/radical.entk-0.6/blob/master/docs/UML/state_diagram.png) (tasks, stages and pipelines)
+* Implement atomicity of all the operations - try-exception-finally. Rollback on exception [DONE]
+* Create unit test and run it for every function [DONE]
+    * Added pytests that check for 1) type errors, 2) value errors and 3) thread start and terminate functionality
+    * [Integrated with travis](https://travis-ci.org/vivek-bala/radical.entk-0.6)
+* Determine stateless and stateful entities
+    * Stateful - Tasks, Stages, Pipelines
+    * Stateless - AppManager  
+* Design, implementation changes and reiteration of sequence diagram [15 March 2017]
+* Plots comparing cpu and memory consumption of using references vs task objects: [Task variation](https://github.com/vivek-bala/radical.entk-0.6/blob/master/tests/cpu_memory/compare_performance_objects_vs_references/plot_comparison_task_variation.pdf), [Stage variation](https://github.com/vivek-bala/radical.entk-0.6/blob/master/tests/cpu_memory/compare_performance_objects_vs_references/plot_comparison_stage_variation.pdf), [Pipeline variation](https://github.com/vivek-bala/radical.entk-0.6/blob/master/tests/cpu_memory/compare_performance_objects_vs_references/plot_comparison_pipelines_variation.pdf) [03 March 2017]
+* Iterate over cpu and memory consumptions plots - [2D plots](https://github.com/vivek-bala/radical.entk-0.6/tree/master/tests/cpu_memory/plots-2D), [3D plots](https://github.com/vivek-bala/radical.entk-0.6/tree/master/tests/cpu_memory/plots-3D) [15 Feb 2017]
+* Iterate on class diagram [07 Feb 2017]
+* Plot cpu, memory consumption of set-list-set data structure [03 Feb 2017]
+* Investigate lists/sets vs graphing tools [25 Jan 2016]
+* Architecture diagram [Image](https://docs.google.com/drawings/d/13CnI6W3vea_oJuk-0glbdgzWr2Opw1ZS2xqub7mCW4w/edit?usp=sharing) [28 Dec 2016]
+* Come up with a draft communication diagram [04 Jan 2016]
+    * Files, diagrams below
+* Identify events and derive a state model [TBD]
+    * Some notes about ExecutionPattern entities and states [Image](https://drive.google.com/file/d/0Bwzz1oGfwCkacE9jZkRPRHV6ZFU/view?usp=sharing)
+
+## Reading list
+
+* Chapters ~~2, 14, 15, 16~~, 21 (DISTRIBUTED SYSTEMS: Concepts and Design - George Coulouris)
+* Principles of Model Checking
+* Failure modes and effect anaylsis
+* Headfirst OOAD
+
+## Related files/documents
+
+* [EnTK proposed objects](https://drive.google.com/file/d/0Bwzz1oGfwCkaRTc4b1E3UDd1amM/view?usp=sharing)
+* [Class diagram](https://github.com/vivek-bala/radical.entk-0.6/blob/master/docs/UML/class_diagram.png) 
+* [Execution sequence](https://github.com/vivek-bala/radical.entk-0.6/blob/master/docs/UML/sequence_diagram.png)
+* [State diagram](https://github.com/vivek-bala/radical.entk-0.6/blob/master/docs/UML/state_diagram.png) (tasks, stages and pipelines)
+* [Architecture diagram](https://docs.google.com/drawings/d/13CnI6W3vea_oJuk-0glbdgzWr2Opw1ZS2xqub7mCW4w/edit?usp=sharing) 
+* Graphs - [2D plots](https://github.com/vivek-bala/radical.entk-0.6/tree/master/tests/cpu_memory/all_data_objects/plots-2D), [3D plots](https://github.com/vivek-bala/radical.entk-0.6/tree/master/tests/cpu_memory/all_data_objects/plots-3D)
+* Raw data, plotting script (ipynb) - [Link](https://github.com/vivek-bala/radical.entk-0.6/tree/master/tests/cpu_memory)
+* Software design idea - [Fig](https://drive.google.com/file/d/0Bwzz1oGfwCkaSTRYSF8wT2xKZWs/view?usp=sharing)
