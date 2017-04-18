@@ -1,5 +1,14 @@
 # EnTK meeting -- VB, MT -- Apr 18 2017
 
+## New actions
+
+* State diagrams, sequence diagram, failure diagram - High
+* Prototype with unit tests - High
+* Process throughput plots with TTC, Memory consumption, Queue size (bytes)
+    * Observe TTC and memory consumption
+* Prepare presentation for internal meeting
+
+
 ## Current actions
 
 * Add q size and memory consumption to the throughput plot 
