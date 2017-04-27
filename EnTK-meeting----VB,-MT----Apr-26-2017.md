@@ -2,6 +2,13 @@
 
 ## New actions
 
+* Add sequence diagram for the process's activities
+* Look at the memory consumption for 16,16,16 32,32,32.
+* Look at memory consumption as a function of the size of tasks
+* Look at memory consumption as a function of the number of tasks.
+* Presentation to be about both the process and the work.
+* Presentation+demo to be stable by T-48hrs.
+
 ## Current actions
 
 * UMLs:
