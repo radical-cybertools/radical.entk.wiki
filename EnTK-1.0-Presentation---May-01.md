@@ -8,3 +8,4 @@
 * What if the dequeuer pops the task from the queue but fails to update the Stage/Pipeline?
 * How will EnTK enable checkpointing application kernels? What are the requirements of checkpointing applications?
 * Plot max and min memory consumed for Slide 15 and discuss with Alessio
+* Discuss with Alessio the difference between current data structure and DAG
