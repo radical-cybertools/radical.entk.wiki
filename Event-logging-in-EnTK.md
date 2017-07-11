@@ -4,6 +4,8 @@ This wiki describes some of the events that are logged in the profiles. This log
 
 Events from 4 modules are logged into their respective profile files. We describe below the events logged in each module in temporal order (bar difference between concurrent threads/processes)
 
+**Note**: The state updates are also logged in the same profile file
+
 ## Resource Manager
 
 ```
@@ -75,16 +77,10 @@ creating tmgr process
 starting tmgr process
 tmgr process started
 tmgr infrastructure setup done
-terminating tmgr process
-tmgr process terminated
-```
-
-## Task Processor
-
-
-```
 cud from task - create
 cud from task - done
 task from cu - create
 task from cu - done
+terminating tmgr process
+tmgr process terminated
 ```
