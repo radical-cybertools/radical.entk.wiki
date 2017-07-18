@@ -9,7 +9,7 @@
 * Ongoing: Documentation of all exceptions + code improvement (+ comments) towards code review
     * Link: http://radicalentk-06.readthedocs.io/en/fix-improve_code_doc/
     * Current devel: http://radicalensemblemd.readthedocs.io/en/devel/
-* TODO: Probes to measure communication time, test reinvoking terminated processes/threads to check for correct continuity
+* TODO: Probes to measure communication time, test reinvoking terminated processes/threads to check for correct continuity, work on analytics to generate necessary dataframes
 * HPC-workflows open issues: waiting for Weiming to confirm output, waiting for Youyi to confirm issues + VB to test replication of issue on Rhea and Stampede2, Rhea ticket open, RP CU desc issue open
 
 # Previous work
