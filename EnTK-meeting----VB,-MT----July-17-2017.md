@@ -7,6 +7,9 @@
 * Synchronizer fixed - had to step back a few steps and re-implement
 * Fix unit test failure and added regression test on localhost (all on Travis - https://travis-ci.org/vivek-bala/radical.entk-0.6)
 * Ongoing: Documentation of all exceptions + code improvement (+ comments) towards code review
+    * Link: http://radicalentk-06.readthedocs.io/en/fix-improve_code_doc/
+    * Current devel: http://radicalensemblemd.readthedocs.io/en/devel/
+* TODO: Probes to measure communication time, test reinvoking terminated processes/threads to check for correct continuity
 * HPC-workflows open issues: waiting for Weiming to confirm output, waiting for Youyi to confirm issues + VB to test replication of issue on Rhea and Stampede2, Rhea ticket open, RP CU desc issue open
 
 # Previous work
