@@ -4,6 +4,8 @@
 
 ## Meeting notes
 
+* Todos: Patrick to provide us with a working example script along with smaller scale data and instructions
+
 The MSKCC usecase discussed is one iterating Pipeline, **P**, where the second stage is an Ensemble of iterating Pipelines, **p**:
 
 **P** = [Preprocessing, (**p**,**p**,...) , MBAR Analysis]
