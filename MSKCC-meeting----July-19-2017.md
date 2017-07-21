@@ -77,9 +77,7 @@ Each of the pipelines **p** from the second stage provide **n** weights to the M
 
 In the simple case, MBAR is run over all pipelines of the second stage. In the future, we might decide to run MBAR on a subset of the pipelines of the second stage (e.g.: MBAR over the first 50 pipelines, remaining pipelines are canceled).
 
-
-
-Full picture of the workflow:
+#### Full picture of the workflow
 
 ```
                                  ------      -------------------
