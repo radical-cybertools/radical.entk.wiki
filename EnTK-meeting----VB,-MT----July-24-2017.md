@@ -6,13 +6,13 @@
 
 * Ongoing: Documentation of all exceptions + code improvement (+ comments) towards code review
     * Link: http://radicalentk-06.readthedocs.io/en/fix-improve_code_doc/
-    * Current devel: http://radicalensemblemd.readthedocs.io/en/devel/
-* Probes to measure communication time
+    * Current devel: http://radicalensemblemd.readthedocs.io/en/devel/ : Due 7/27/2017
+* Probes to measure communication time: Done.
 * Work on analytics to generate necessary dataframes - currently creating profiler in entk ~(2 hours - can get durations)
     * Directly using analytics seems a bit more work. From this integration point of view, it will good to get an list of requirements from radical.entk.utils (similar to radical.pilot.utils). For example, there is not JSON file in EnTK only csv files.
-* TODO: test reinvoking terminated processes/threads to check for correct continuity ~( 1 hr)
-* VB to test replication of issue on Rhea and Stampede2: Can reproduce on Rhea, waiting for ORNL to fix bizzare permission issue. waiting for Youyi to confirm issue on Stampede 
-* HPC-workflows open issues: waiting for Weiming to confirm output, , Rhea ticket open, RP CU desc issue open
+* TODO: test re-invoking terminated processes/threads to check for correct continuity ~( 1 hr): Due 7/27/2017
+* VB to test replication of issue on Rhea and Stampede2: Can reproduce on Rhea, waiting for ORNL to fix bizzare permission issue (done). Waiting for Youyi to confirm issue on Stampede.
+* HPC-workflows open issues: waiting for Weiming to confirm output, Rhea ticket open, RP CU desc issue open
 * Discuss presentations + tutorials. Map groups to EnTK versions
     * Current EnTK master (0.4) uses RP master
     * Current EnTK devel (0.5) uses RP devel
