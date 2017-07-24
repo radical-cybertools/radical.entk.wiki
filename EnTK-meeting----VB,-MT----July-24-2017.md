@@ -17,6 +17,8 @@
     * Current EnTK master (0.4) uses RP master
     * Current EnTK devel (0.5) uses RP devel
     * New EnTK (0.6) uses RP devel
+    * Groups: PU, PSU (ideally 0.6) | UCL (ideally 0.5) | ORNL (new) (ideally 0.5)
+
 
 # Previous work
 
