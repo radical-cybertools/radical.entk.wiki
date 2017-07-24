@@ -38,16 +38,13 @@
     * [Class Diagram](https://drive.google.com/file/d/0Bwzz1oGfwCkaTG5lRm9PczJqZW8/view?usp=sharing)
     * [Sequence Diagram](https://drive.google.com/file/d/0Bwzz1oGfwCkadTlhalBhQ1lKR0E/view?usp=sharing)
     * Prototype not yet finished
-
 * Another design is to avoid all this communication between processes and threads. Use a local DB with which the appmanager process and execution manager process interacts with.
-
 * Benchmark performance pipes instead of queues
     * [Pipes](https://github.com/vivek-bala/radical.entk-0.6/blob/master/design_helpers/procs_throughput/notebooks/analyzer-pipes.ipynb)
     * [Queues](https://github.com/vivek-bala/radical.entk-0.6/blob/master/design_helpers/procs_throughput/notebooks/analyzer-fixed-task-3.ipynb)
 * Benchmark performance of rabbitmq 
     * [Notebook](https://github.com/vivek-bala/radical.entk-0.6/blob/feature/mq/design_helpers/mq/rabbitmq/plotme.ipynb)
 * Benchmark performance of queues on a smaller VM to see if the optimal point moves from (8,8,8)
-
 * Add sequence diagram for the process's activities
 * Look at the memory consumption for 16,16,16 32,32,32.
 * Look at memory consumption as a function of the size of tasks
