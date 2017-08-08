@@ -28,4 +28,6 @@ The following table is a consolidation of a high level understanding of Adaptive
 EnTK supports lazy creation of tasks and as a first iteration supports task count and task attribute adaptivity implicitly. Task order adaptivity is supported by exposing methods to move pointers to the current execution around the workflow.
 
 
+* Previous reading of the NIH proposal suggested that these 3 modes of adaptivity: task count, task order and task attribute are sufficient to express multiple MD algorithms. Revision is pending.
+
 * MSM efforts summary: https://github.com/vivek-bala/adaptive-msm-openmm/wiki/MSM-report---08-04-17
