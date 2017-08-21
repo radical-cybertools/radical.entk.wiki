@@ -9,6 +9,7 @@
     * 0.6 becomes new devel
 * Iterations on paper - requirements, usecase descriptions, experiments - first pass
     * Working on Design currently, next related work
+    * Link: https://docs.google.com/document/d/1mX_Z5Nto-nJerRKFF-EyiUhQJKDKA_7aCKrBz8GGlUo/edit#
 * Started experiments for 5.2.2.2 and 5.2.2.4
     * Discuss draft plot
     * 5.2.2.2 - https://github.com/radical-experiments/entk-experiments/tree/master/exp-5-2-2-2
