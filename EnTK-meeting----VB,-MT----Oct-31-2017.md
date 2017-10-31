@@ -18,7 +18,7 @@
            * Append a Stage to the Pipeline
            * Skip stages of the Pipeline
     * Experiments repo: https://github.com/radical-experiments/adaptive-bms-experiments
-    * Paper repo: TBD
+    * Paper repo: https://github.com/radical-collaboration/adaptive-bms-paper
 
 * AdaptiveMD (work with John, Eugen, Sebastian and Manuel)
     * John documenting all the changes he made.
