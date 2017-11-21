@@ -29,3 +29,12 @@ Release                                               | Planned Release Date | R
 * [[Notes 09-03-2014]]
 * [[Notes 09-10-2014]]
 * [[Notes 09-17-2014]]
+
+# Users
+
+| Institution | Version | Branch |
+|-------------|---------|--------|
+| Princeton University| v0.6 | feature/gpu | 
+| Penn State University: v0.6 | devel |
+| University College of London | v0.6 | experiments/jdakka |
+| Denver University | v0.6 | feature/adaptivity |
