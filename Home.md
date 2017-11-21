@@ -32,9 +32,9 @@ Release                                               | Planned Release Date | R
 
 # Users
 
-| Institution | Version | Branch |
-|-------------|---------|--------|
-| Princeton University| v0.6 | feature/gpu | 
-| Penn State University: v0.6 | devel |
-| University College of London | v0.6 | experiments/jdakka |
-| Denver University | v0.6 | feature/adaptivity |
+| Institution                  | Version | Branch             |
+|------------------------------|---------|--------------------|
+| Princeton University         | v0.6    | feature/gpu        | 
+| Penn State University        | v0.6    | devel              |
+| University College of London | v0.6    | experiments/jdakka |
+| Denver University            | v0.6    | feature/adaptivity |
