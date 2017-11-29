@@ -1,40 +1,61 @@
 # Documentation
 
-* End-user documentation can be found at http://radicalensemblemd.readthedocs.org/en/latest/
-* [Use-Cases and Proof-of-Concepts](Use-Cases-and-Proof-Of-Concepts)
-
-# Performance Data
-
-* Our [workspace for performance data collection and analysis](Performance)
+* RTD: http://radicalensemblemd.readthedocs.io/en/latest/
+* Technical paper: https://arxiv.org/abs/1710.08491
 
 # Release Planning
 
-Release                                               | Planned Release Date | Release Data | Status   | Git Tag
-------------------------------------------------------|----------------------|--------------|----------|--------
-[EnsembleMD Toolkit 0.1](Toolkit-Release-0.1)         | November 1st         | Nov. 11th    | Released | [0.1](https://github.com/radical-cybertools/radical.ensemblemd/tree/0.1)
-[EnsembleMD Toolkit 0.2](Toolkit-Release-0.2)         | ~ January 16th       | Feb. 4th     | Released | [0.2](https://github.com/radical-cybertools/radical.ensemblemd/tree/0.2)
-[EnsembleMD Toolkit 0.2 TESTING](Toolkit-Release-Test-0.2)  | -              | -            | Complete | -
-[EnsembleMD Toolkit 0.3](Toolkit-Release-0.3)         | ~ March 6th          | -            | WIP      | [0.3](https://github.com/radical-cybertools/radical.ensemblemd/tree/0.3)
-[EnsembleMD Toolkit 0.3 TESTING](Toolkit-Release-Test-0.3)  | -              | -            | -        | 
-[EnsembleMD Toolkit 0.4](Toolkit-Release-0.4)         | ~ March 6th          | -            | -        | [0.4](https://github.com/radical-cybertools/radical.ensemblemd/tree/0.4)
-[EnsembleMD Toolkit 0.4 TESTING](Toolkit-Release-Test-0.4)  | -              | -            | -        | 
-
-# Other Documents
-
-* TODO items from CDI meetings: https://docs.google.com/document/d/1CcIHpjSx97xrfTBJUtuadSuFSNwe52e4ATphm3HpG_Y/edit
-* ExTASY testing protocol: https://docs.google.com/spreadsheets/d/1dzDsTRP1QeX-4ZKI-kKrAF0mDwxTdDUSvYCGm1KVopg/edit#gid=0
- 
-# Meeting Notes
-
-* [[Notes 09-03-2014]]
-* [[Notes 09-10-2014]]
-* [[Notes 09-17-2014]]
+Release                                               | Status   | Git Tag |
+------------------------------------------------------|----------|---------|
+[EnsembleMD Toolkit 0.1](Toolkit-Release-0.1)         | Released | [0.1](https://github.com/radical-cybertools/radical.ensemblemd/tree/0.1)
+[EnsembleMD Toolkit 0.2](Toolkit-Release-0.2)         | Released | [0.2](https://github.com/radical-cybertools/radical.ensemblemd/tree/0.2)
+[EnsembleMD Toolkit 0.3](Toolkit-Release-0.3)         | Released | [0.3](https://github.com/radical-cybertools/radical.ensemblemd/tree/0.3)
+[EnsembleMD Toolkit 0.4](Toolkit-Release-0.4)         | Released | [0.4](https://github.com/radical-cybertools/radical.ensemblemd/tree/0.4)
+[Ensemble Toolkit 0.5](Toolkit-Release-0.5)           | Released | [0.5](https://github.com/radical-cybertools/radical.entk/tree/0.5)
+[Ensemble Toolkit 0.6](Toolkit-Release-0.6)           | Planned |  [Milestone 0.6]()
 
 # Users
 
-| Institution                  | Version | Branch             |
-|------------------------------|---------|--------------------|
-| Princeton University         | v0.6    | feature/gpu        | 
-| Penn State University        | v0.6    | devel              |
-| University College of London | v0.6    | experiments/jdakka |
-| Denver University            | v0.6    | feature/adaptivity |
+| Institution                      | Version | Branch             |
+|----------------------------------|---------|--------------------|
+| Princeton University             | v0.6    | feature/gpu        | 
+| Penn State University            | v0.6    | devel              |
+| University College of London     | v0.6    | experiments/jdakka |
+| University of Colorado Boulder   | v0.6    | feature/adaptivity |
+
+
+# Dev Meeting notes
+
+* [EnTK meeting VB, MT Nov 21 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Nov-21-2017)
+* [EnTK meeting VB, MT Oct 31 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Oct-31-2017)
+* [EnTK meeting VB, MT Aug 21 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Aug-21-2017)
+* [EnTK meeting VB, MT Aug 14 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Aug-14-2017)
+* [EnTK meeting VB, MT Aug 07 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Aug-07-2017)
+* [EnTK meeting VB, MT July 24 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----July-24-2017)
+* [EnTK meeting VB, MT July 17 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----July-11-2017)
+* [EnTK meeting VB, MT July 11 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----July-11-2017)
+* [EnTK meeting VB, MT May 23 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----May-23-2017)
+* [EnTK meeting VB, MT May 09 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----May-09-2017)
+* [EnTK meeting VB, MT Apr 26 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Apr-26-2017)
+* [EnTK meeting VB, MT Apr 18 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Apr-18-2017)
+* [EnTK meeting VB, MT Apr 11 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Apr-11-2017)
+* [EnTK meeting VB, MT Apr 06 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Apr-06-2017)
+* [EnTK meeting VB, MT Mar 22 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Mar-22-2017)
+* [EnTK meeting VB, MT Mar 15 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Mar-15-2017)
+* [EnTK meeting VB, MT Mar 10 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Mar-10-2017)
+* [EnTK meeting VB, MT Mar 03 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Mar-03-2017)
+* [EnTK meeting VB, MT Feb 15 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Feb-15-2017)
+* [EnTK meeting VB, MT Feb 08 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Feb-08-2017)
+* [EnTK meeting VB, MT Feb 01 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Feb-01-2017)
+* [EnTK meeting VB, MT Jan 18 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Jan-18-2016)
+* [EnTK meeting VB, MT Jan 04 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Jan-04-2016)
+* [EnTK meeting VB, MT Dec 29 2016](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Dec-29-2016)
+
+
+
+
+
+
+
+
+
