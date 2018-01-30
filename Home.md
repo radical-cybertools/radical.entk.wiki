@@ -2,8 +2,8 @@
 
 * RTD: http://radicalensemblemd.readthedocs.io/en/latest/
 * Technical papers 
-    * [Harnessing the Power of Many: Extensible Toolkit for Scalable Ensemble Applications](https://arxiv.org/abs/1710.08491)
-    * [Ensemble Toolkit: Scalable and Flexible Execution of Ensembles of Tasks](https://arxiv.org/abs/1602.00678) (2016)
+    * [Harnessing the Power of Many: Extensible Toolkit for Scalable Ensemble Applications](https://arxiv.org/abs/1710.08491) (IPDPS 2018)
+    * [Ensemble Toolkit: Scalable and Flexible Execution of Ensembles of Tasks](https://arxiv.org/abs/1602.00678) (ICPP 2016)
 
 # Release Planning
 
@@ -28,6 +28,8 @@ Release                                               | Status   | Git Tag |
 
 # Dev Meeting notes
 
+* [EnTK meeting VB, MT Jan 30 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Jan-30-2018)
+* [EnTK meeting VB, MT Dec 05 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Dec-05-2017)
 * [EnTK meeting VB, MT Nov 21 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Nov-21-2017)
 * [EnTK meeting VB, MT Oct 31 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Oct-31-2017)
 * [EnTK meeting VB, MT Aug 21 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Aug-21-2017)
