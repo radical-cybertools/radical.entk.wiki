@@ -2,6 +2,8 @@
 
 ## New actions
 
+* ToC for proposal [high]
+
 ## Current actions
 
 * EnTK 
