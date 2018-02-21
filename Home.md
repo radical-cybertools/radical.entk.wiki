@@ -1,6 +1,6 @@
 # Documentation
 
-* RTD: http://radicalensemblemd.readthedocs.io/en/latest/
+* Documentation: http://radicalensemblemd.readthedocs.io/en/latest/
 * Technical papers 
     * [Harnessing the Power of Many: Extensible Toolkit for Scalable Ensemble Applications](https://arxiv.org/abs/1710.08491) (IPDPS 2018)
     * [Ensemble Toolkit: Scalable and Flexible Execution of Ensembles of Tasks](https://arxiv.org/abs/1602.00678) (ICPP 2016)
