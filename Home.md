@@ -28,7 +28,7 @@ Release                                               | Status   | Git Tag |
 | Rutgers University (Chem Engg)   | v0.6    | devel              |
 
 
-# Dev Meeting notes
+# Meetings
 
 * [EnTK meeting VB, MT Jan 30 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Jan-30-2018)
 * [EnTK meeting VB, MT Dec 05 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Dec-05-2017)
