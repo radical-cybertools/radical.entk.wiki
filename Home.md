@@ -5,7 +5,7 @@
     * [Harnessing the Power of Many: Extensible Toolkit for Scalable Ensemble Applications](https://arxiv.org/abs/1710.08491) (IPDPS 2018)
     * [Ensemble Toolkit: Scalable and Flexible Execution of Ensembles of Tasks](https://arxiv.org/abs/1602.00678) (ICPP 2016)
 
-# Release Planning
+# Releases
 
 Release                                               | Status   | Git Tag |
 ------------------------------------------------------|----------|---------|
@@ -14,7 +14,7 @@ Release                                               | Status   | Git Tag |
 [EnsembleMD Toolkit 0.3](Toolkit-Release-0.3)         | Released | [0.3](https://github.com/radical-cybertools/radical.ensemblemd/tree/0.3)
 [EnsembleMD Toolkit 0.4](Toolkit-Release-0.4)         | Released | [0.4](https://github.com/radical-cybertools/radical.ensemblemd/tree/0.4)
 [Ensemble Toolkit 0.5](Toolkit-Release-0.5)           | Released | [0.5](https://github.com/radical-cybertools/radical.entk/tree/0.5)
-[Ensemble Toolkit 0.6](Toolkit-Release-0.6)           | Planned |  [Milestone 0.6]()
+[Ensemble Toolkit 0.6](Toolkit-Release-0.6)           | Feb 2018 |  [Milestone 0.6]()
 
 # Users
 
