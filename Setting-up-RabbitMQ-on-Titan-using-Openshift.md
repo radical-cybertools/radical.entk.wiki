@@ -1,4 +1,4 @@
-# Setting up RabbitMQ using Openshift on Titan
+# Setting up RabbitMQ on Titan using Openshift
 
 ## Connecting to the Openshift web UI
 
