@@ -8,7 +8,7 @@
     * Status 
     * 0.6.2 to be released this week 
         * pending response from SM, JD and Princeton
-        * VB working reporter
+        * VB working on reporter
         * Integration tests via jenkins to different resources + different RMQ hosts
     * Integrated with analytics
 
