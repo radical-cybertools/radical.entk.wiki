@@ -30,38 +30,37 @@ Release                                               | Status   | Git Tag |
 
 # Meetings
 
-* [EnTK meeting VB, MT Jan 30 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Jan-30-2018)
-* [EnTK meeting VB, MT Dec 05 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Dec-05-2017)
-* [EnTK meeting VB, MT Nov 21 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Nov-21-2017)
-* [EnTK meeting VB, MT Oct 31 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Oct-31-2017)
-* [EnTK meeting VB, MT Aug 21 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Aug-21-2017)
-* [EnTK meeting VB, MT Aug 14 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Aug-14-2017)
-* [EnTK meeting VB, MT Aug 07 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Aug-07-2017)
-* [EnTK meeting VB, MT July 24 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----July-24-2017)
-* [EnTK meeting VB, MT July 17 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----July-11-2017)
-* [EnTK meeting VB, MT July 11 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----July-11-2017)
-* [EnTK meeting VB, MT May 23 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----May-23-2017)
-* [EnTK meeting VB, MT May 09 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----May-09-2017)
-* [EnTK meeting VB, MT Apr 26 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Apr-26-2017)
-* [EnTK meeting VB, MT Apr 18 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Apr-18-2017)
-* [EnTK meeting VB, MT Apr 11 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Apr-11-2017)
-* [EnTK meeting VB, MT Apr 06 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Apr-06-2017)
-* [EnTK meeting VB, MT Mar 22 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Mar-22-2017)
-* [EnTK meeting VB, MT Mar 15 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Mar-15-2017)
-* [EnTK meeting VB, MT Mar 10 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Mar-10-2017)
-* [EnTK meeting VB, MT Mar 03 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Mar-03-2017)
-* [EnTK meeting VB, MT Feb 15 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Feb-15-2017)
-* [EnTK meeting VB, MT Feb 08 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Feb-08-2017)
-* [EnTK meeting VB, MT Feb 01 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Feb-01-2017)
-* [EnTK meeting VB, MT Jan 18 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Jan-18-2016)
-* [EnTK meeting VB, MT Jan 04 2017](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Jan-04-2016)
-* [EnTK meeting VB, MT Dec 29 2016](https://github.com/radical-cybertools/radical.entk/wiki/EnTK-meeting----VB,-MT----Dec-29-2016)
-
-
-
-
-
-
-
-
-
+* [[EnTK meeting VB,MT 2018 04 03|EnTK-meeting-VB-MT-2018-04-03.md]]
+* [[EnTK meeting VB,MT 2018 03 20|EnTK-meeting-VB-MT-2018-03-20.md]]
+* [[EnTK meeting VB,MT 2018 03 14|EnTK-meeting-VB-MT-2018-03-14.md]]
+* [[EnTK meeting VB,MT 2018 02 27|EnTK-meeting-VB-MT-2018-02-27.md]]
+* [[EnTK meeting VB,MT 2018 02 20|EnTK-meeting-VB-MT-2018-02-20.md]]
+* [[EnTK meeting VB,MT 2018 02 13|EnTK-meeting-VB-MT-2018-02-13.md]]
+* [[EnTK meeting VB,MT 2018 02 06|EnTK-meeting-VB-MT-2018-02-06.md]]
+* [[EnTK meeting VB,MT 2018 01 30|EnTK-meeting-VB-MT-2018-01-30.md]]
+* [[EnTK meeting VB,MT 2017 12 12|EnTK-meeting-VB-MT-2017-12-12.md]]
+* [[EnTK meeting VB,MT 2017 12 05|EnTK-meeting-VB-MT-2017-12-05.md]]
+* [[EnTK meeting VB,MT 2017 11 21|EnTK-meeting-VB-MT-2017-11-21.md]]
+* [[EnTK meeting VB,MT 2017 10 31|EnTK-meeting-VB-MT-2017-10-31.md]]
+* [[EnTK meeting VB,MT 2017 08 21|EnTK-meeting-VB-MT-2017-08-21.md]]
+* [[EnTK meeting VB,MT 2017 08 14|EnTK-meeting-VB-MT-2017-08-14.md]]
+* [[EnTK meeting VB,MT 2017 08 07|EnTK-meeting-VB-MT-2017-08-07.md]]
+* [[EnTK meeting VB,MT 2017 07 24|EnTK-meeting-VB-MT-2017-07-24.md]]
+* [[EnTK meeting VB,MT 2017 07 17|EnTK-meeting-VB-MT-2017-07-17.md]]
+* [[EnTK meeting VB,MT 2017 07 11|EnTK-meeting-VB-MT-2017-07-11.md]]
+* [[EnTK meeting VB,MT 2017 05 23|EnTK-meeting-VB-MT-2017-05-23.md]]
+* [[EnTK meeting VB,MT 2017 05 09|EnTK-meeting-VB-MT-2017-05-09.md]]
+* [[EnTK meeting VB,MT 2017 04 26|EnTK-meeting-VB-MT-2017-04-26.md]]
+* [[EnTK meeting VB,MT 2017 04 18|EnTK-meeting-VB-MT-2017-04-18.md]]
+* [[EnTK meeting VB,MT 2017 04 11|EnTK-meeting-VB-MT-2017-04-11.md]]
+* [[EnTK meeting VB,MT 2017 04 06|EnTK-meeting-VB-MT-2017-04-06.md]]
+* [[EnTK meeting VB,MT 2017 03 22|EnTK-meeting-VB-MT-2017-03-22.md]]
+* [[EnTK meeting VB,MT 2017 03 15|EnTK-meeting-VB-MT-2017-03-15.md]]
+* [[EnTK meeting VB,MT 2017 03 10|EnTK-meeting-VB-MT-2017-03-10.md]]
+* [[EnTK meeting VB,MT 2017 03 03|EnTK-meeting-VB-MT-2017-03-03.md]]
+* [[EnTK meeting VB,MT 2017 02 15|EnTK-meeting-VB-MT-2017-02-15.md]]
+* [[EnTK meeting VB,MT 2017 02 08|EnTK-meeting-VB-MT-2017-02-08.md]]
+* [[EnTK meeting VB,MT 2017 02 01|EnTK-meeting-VB-MT-2017-02-01.md]]
+* [[EnTK meeting VB,MT 2017 01 18|EnTK-meeting-VB-MT-2017-01-18.md]]
+* [[EnTK meeting VB,MT 2017 01 04|EnTK-meeting-VB-MT-2017-01-04.md]]
+* [[EnTK meeting VB,MT 2016 12 29|EnTK-meeting-VB-MT-2016-12-29.md]]
