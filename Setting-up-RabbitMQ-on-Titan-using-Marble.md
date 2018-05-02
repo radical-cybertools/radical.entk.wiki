@@ -1,12 +1,18 @@
-# Setting up RabbitMQ on Titan using Openshift
+# Setting up RabbitMQ on Titan using Marble
 
 ## Connecting to the Openshift web UI
 
 * Setup the SOCKS proxy by running ```ssh -D 8080 <username>@dtn.ccs.ornl.gov``` on your terminal
 * In your browser, go into proxy settings and enter SOCKS host as ```localhost``` and port as ```8080```
-* Open ``https://openshift.ccs.ornl.gov:8443`` in your browser and login using ORNL credentials
+* Open ``https://marble.ccs.ornl.gov:8443`` in your browser and login using ORNL credentials
 
-## Setting up container pod
+
+Follow documentation at https://doc.marble.ccs.ornl.gov to setup a deployment
+and a service. 
+
+## Setting up deployment: https://doc.marble.ccs.ornl.gov/containers/deploy.html
+
+## Setting up container pod (skip if deployment is setup)
 * Select ``Applications>Pod`` from the left sidebar
 * Select ``Project>Import YAML`` from the top-right button.
 * Insert following YAML file:
