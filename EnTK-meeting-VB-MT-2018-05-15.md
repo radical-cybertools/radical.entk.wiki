@@ -12,7 +12,10 @@
     * [SC18 reviews](https://docs.google.com/document/d/1m3PqLjHKGJlJLUbjnJdkhuUF37vMb8JQlhb7ZCvyw4A/edit)
     * Second round due on May 30
 * [PSU visit notes](https://docs.google.com/document/d/1uYtPy_VqoZ24JeU8qgTIUVzCmoCN35gSXFCQpqKXYP0/edit#heading=h.ybywy68jfmuj)
-* IPDPS paper to be updated on arxiv
+* IPDPS 
+    * paper to be updated on arxiv
+    * [Poster draft](https://docs.google.com/presentation/d/1BIPnSyo9Nfx4t_xYIkK_rwD59aoBhkbNBcyRB96uF9s/edit?usp=sharing)
+    * [Presentation](https://docs.google.com/presentation/d/1ZyBBZXf9wCuSwrautz02MphC1dacxLaUbfPu_-wtvb0/edit?usp=sharing)
 * Working on proposal - May 30 due
 * Reading:
     * [Self-adaptive Software: Landscape and Research Challenges](https://www.semanticscholar.org/paper/Self-adaptive-software%3A-Landscape-and-research-Salehie-Tahvildari/06b803b6f4856b9ae36909be2bea326d8bf9f4cc)
