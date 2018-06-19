@@ -6,6 +6,7 @@
     * GPU features
     * Adaptivity features
     * Major documentation work
+* BMS paper [Rejected] 
 * Working on proposal - Iterating
 * Reading:
     * [Self-adaptive Software: Landscape and Research Challenges](https://www.semanticscholar.org/paper/Self-adaptive-software%3A-Landscape-and-research-Salehie-Tahvildari/06b803b6f4856b9ae36909be2bea326d8bf9f4cc)
