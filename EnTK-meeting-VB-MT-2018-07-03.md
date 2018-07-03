@@ -7,6 +7,7 @@
     * Adaptivity features merged and tested
     * Major documentation rework
     * ~95 tests, 78% test coverage currently
+    * What about logos for all our RCT tools?
 * Working on proposal - Iterating
 * [Design discussion for Tmgr state model ](https://github.com/radical-cybertools/radical.entk/issues/243)
 
