@@ -1,5 +1,6 @@
 # Meetings
 ## 2018
+* [[EnTK meeting VB,MT 2018 07 03|EnTK-meeting-VB-MT-2018-07-03]]
 * [[EnTK meeting VB,MT 2018 06 19|EnTK-meeting-VB-MT-2018-06-19]]
 * [[EnTK meeting VB,MT 2018 05 15|EnTK-meeting-VB-MT-2018-05-15]]
 * [[EnTK meeting VB,MT 2018 04 03|EnTK-meeting-VB-MT-2018-04-03]]
