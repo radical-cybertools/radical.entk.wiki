@@ -13,7 +13,7 @@
 * Working on proposal - Closing
     * Handover to SJ, MT on Jul 26 2018
 * IPDPS 2019 paper
-    * Experiment plan created at https://github.com/radical-collaboration/adaptive-bms-paper/wiki/Experiments-for-IPDPS-2018
+    * Experiment plan created at https://github.com/radical-collaboration/adaptive-bms-paper/wiki/Experiments-for-IPDPS-2019
     * Stress-ng installed on BW, pending on Titan
     * Initial tests for experiment setup fails on Titan+BW with https://github.com/radical-cybertools/radical.pilot/issues/1671 
 
