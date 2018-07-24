@@ -1,5 +1,9 @@
 # EnTK meeting -- VB, MT -- July 24 2018
 
+## New actions
+
+* Work towards design considerations to add another RTS -- Dask -- with work IP
+
 ## Current actions
 
 * EnTK 0.7.3 released
