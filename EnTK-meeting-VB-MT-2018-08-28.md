@@ -9,7 +9,7 @@
     * Experiment plan created at https://github.com/radical-collaboration/adaptive-bms-paper/wiki/Experiments-for-IPDPS-2019 (SJ reviewed)
     * Task count adaptivity experiments on BW, Titan fail with https://github.com/radical-cybertools/radical.pilot/issues/1691
     * Experiment data upload to https://github.com/radical-experiments/adap-bms-exps-ipdps18
-
+* [0.7.5](https://github.com/radical-cybertools/radical.entk/issues?q=is%3Aopen+is%3Aissue+milestone%3A0.7.5) to be released on Sep 05 (not Sep 04)
 
 
 ## Previous work
