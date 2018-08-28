@@ -2,6 +2,10 @@
 
 ## New actions
 
+* Review Xbow/Xflow, add notes to email thread
+* ORTE on Titan
+
+
 ## Current actions
 
 * Draft of proposal - 08-29-2018
