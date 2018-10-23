@@ -3,6 +3,7 @@
 
 ## New actions
 
+* Consider software-x paper for EnTK
 
 ## Current actions
 
