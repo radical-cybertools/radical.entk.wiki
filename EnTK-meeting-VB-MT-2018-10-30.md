@@ -10,6 +10,9 @@
 * Proposal submitted - Defense at 2pm E on 08 Nov 2018
     * Working on presentation -- draft on ~~Sunday, 28 October 2018~~ Tuesday, 30 October 2018
     * Committee member requested slides one week in advance (01 Nov 2018)
+* [Earthcube meeting presentation](https://docs.google.com/presentation/d/1tejJwj41NmXYc2by-e7RP3JWhGeQ70-R6qJ-00PTZsM/edit?usp=sharing): Will release today (30 October 2018)
+    * Can get input from PSU and PU(?)
+    * Weekly meeting tomorrow?
 * Simulator/Calculator
     * Repo: https://github.com/vivek-bala/EM_simulator
     * [UML repo](https://repository.genmymodel.com/b.vivek91/Calculator): Preliminary design through Class and Sequence diagram, restructuring code
