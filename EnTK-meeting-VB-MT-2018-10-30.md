@@ -3,6 +3,7 @@
 ## New actions
 
 * Consider software-x paper for EnTK
+* Add noise to the executor: workload noise and system noise
 
 ## Current actions
 
