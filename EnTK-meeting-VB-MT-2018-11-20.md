@@ -3,6 +3,7 @@
 ## New actions
 
 * Iterated on ToC
+    * Repo: https://github.com/vivek-bala/phd_thesis
 * Discussion regarding Repex usecase
 * Calculator:
     * Repo: https://github.com/vivek-bala/wlms_calculator
