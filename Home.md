@@ -1,7 +1,6 @@
-# Wiki to document progress/activities of PhD
+# Ensemble Toolkit wiki
 
-This is the landing page for all documents and meeting notes taken during
-the PhD.
+Welcome to the Ensemble Toolkit wiki. This is the landing page for the RADICAL Ensemble Toolkit.
 
 ## Papers and tools
 
