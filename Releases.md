@@ -22,3 +22,7 @@ Release                                               | Status   | Git Tag |
 [Ensemble Toolkit 0.7](Toolkit-Release-0.7.0)         | Oct 2018 | [0.7.8](https://github.com/radical-cybertools/radical.entk/tree/0.7.8)
 [Ensemble Toolkit 0.7](Toolkit-Release-0.7.0)         | Nov 2018 | [0.7.9](https://github.com/radical-cybertools/radical.entk/tree/0.7.9)
 [Ensemble Toolkit 0.7](Toolkit-Release-0.7.0)         | Nov 2018 | [0.7.10](https://github.com/radical-cybertools/radical.entk/tree/0.7.10)
+[Ensemble Toolkit 0.7](Toolkit-Release-0.7.0)         | Jan 2019 | [0.7.11](https://github.com/radical-cybertools/radical.entk/tree/0.7.11)
+[Ensemble Toolkit 0.7](Toolkit-Release-0.7.0)         | Feb 2019 | [0.7.12](https://github.com/radical-cybertools/radical.entk/tree/0.7.12)
+[Ensemble Toolkit 0.7](Toolkit-Release-0.7.0)         | Feb 2019 | [0.7.13](https://github.com/radical-cybertools/radical.entk/tree/0.7.13)
+[Ensemble Toolkit 0.7](Toolkit-Release-0.7.0)         | Mar 2019 | [0.7.13](https://github.com/radical-cybertools/radical.entk/tree/0.7.16)
