@@ -14,9 +14,9 @@ Let's take a look at each of the steps in detail.
 
 ## Creating milestones
 
-Each release is associated with a milestone. As such, we have a new milestone
+Each release is associated with a milestone. As such, there is a new milestone
 every month. It is recommended to use either the version number of the next
-release or month+year to identify this milestone.
+release or month+year to identify these milestones.
 
 * Create a milestone by going to the Issues tab and clicking on the milestone
 button under the tab. Give the milestone an appropriate name. A due date can
@@ -91,6 +91,6 @@ python setup.py sdist    # this would create a tarball of the form radical.entk-
 twine upload --skip-existing dist/<tarball name>
 <will be prompted for PyPi username and pwd>
 ```
-4. Once you have pushed to PyPi, this will create automatically create a PR in the EnTK conda [feedstock](https://github.com/conda-forge/radical.entk-feedstock). If all tests passed, merge the PR or address the test failures.
+4. Once you have pushed to PyPi, this will automatically create a PR in the EnTK conda [feedstock](https://github.com/conda-forge/radical.entk-feedstock). If all tests passed, merge the PR or address the test failures.
 
 ## FAQ
