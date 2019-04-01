@@ -66,7 +66,7 @@ above, but you release ASAP instead of a monthly release.
 
 Create a "hotfix" branch off master with the name ``hotfix/<very small description of the issue>``
 
-Please follow these steps for every feature or fix branch:
+Please follow these steps for every hotfix branch:
 
 1. Implement your fix in the hotfix branch and create a PR towards master.
 2. Ensure that any new code is tested (in general the test coverage should be 85%)
@@ -92,5 +92,6 @@ twine upload --skip-existing dist/<tarball name>
 <will be prompted for PyPi username and pwd>
 ```
 4. Once you have pushed to PyPi, this will automatically create a PR in the EnTK conda [feedstock](https://github.com/conda-forge/radical.entk-feedstock). If all tests passed, merge the PR or address the test failures.
+5. Once released, sync the master branch with other appropriate branches to minimize divergence from the released version.
 
 ## FAQ
