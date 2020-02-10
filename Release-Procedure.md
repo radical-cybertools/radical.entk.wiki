@@ -35,7 +35,7 @@
 
 # Publishing a release
   1. If approved, move to master branch and pull in the merged content: `git checkout master`, then `git pull`
-  2. Create tag: `git tag -a v1.0.1 -m "release v1.0.1.2"`
+  2. Create tag: `git tag -a v1.0.1 -m "release v1.0.1"`
   3. Push tag to GitHub: `git push --tags`
   4. Release on PyPI: `python setup.py sdist; twine upload --skip-existing dist/radical.entk-1.0.1.tar.gz`
   5. Verify PyPI version on: https://pypi.python.org/pypi/radical.entk
