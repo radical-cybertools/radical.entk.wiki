@@ -5,7 +5,8 @@
 
   1. If the release is a milestone release: no open tickets for the milestone
   2. Travis CI on `devel` is `passing` (http://ci.radical-project.org/job/radical.entk.devel/branch/devel/)
-
+  3. PyPI maintainer
+  4. Repo maintainer (admin: https://github.com/orgs/radical-cybertools/teams/admin)
 
 # Release process; regular
 
