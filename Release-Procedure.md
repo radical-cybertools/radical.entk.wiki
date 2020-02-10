@@ -1,6 +1,9 @@
 
 * **Release Manager:** HL
 
+# Release schedule
+  - 1st Tuesday of the month
+
 # Preconditions for Release:
 
   1. If the release is a milestone release: no open tickets for the milestone
