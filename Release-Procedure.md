@@ -35,23 +35,6 @@
   3. Push tag to GitHub: `git push --tags`
   4. Release on PyPI: `python setup.py sdist; twine upload --skip-existing dist/radical.entk-1.0.1.tar.gz`
   5. Verify PyPI version on: https://pypi.python.org/pypi/radical.entk
-  6. Announce Release to audience:
-    ```
-    To: radical-cybertools@googlegroups.com
-    Subject: Announcing RADICAL-EnTK v1.0.1
-    
-    Dear Users,
-
-    We are happy to announce a new release of RADICAL-EnTK.
-
-    This release brings $MAJOR_NEW_FEATURE / $BUGFIX ...
-
-    Installation guide is at: https://radicalentk.readthedocs.io/en/latest/install.html
-
-    $CLOSING,
-    $NAME
-    ``` 
-  7. `GOTO "Post Release"`
 
 
 # Post Release
