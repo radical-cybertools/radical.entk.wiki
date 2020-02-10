@@ -1,7 +1,7 @@
 
 * **Release Manager:** HL
 
-# Release schedule
+# Regular release schedule
   - 1st Tuesday of the month
 
 # Preconditions for Release:
