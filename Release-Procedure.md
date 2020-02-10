@@ -46,3 +46,6 @@
   1. Merge master into devel branch: `git checkout devel; git merge master; git push origin devel`
   2. Merge devel into all open development branches: `for b in $branches; do git checkout $b; git merge master; done`
   3. Delete the branch for the release e.g. release/1.0.1 or hotfix/issue_123
+
+# Release history
+  - https://github.com/radical-cybertools/radical.entk/releases
