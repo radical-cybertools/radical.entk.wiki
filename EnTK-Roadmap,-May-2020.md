@@ -32,3 +32,8 @@ Platform Support
 - Longhorn at TACC
 - Theta at ANL
 - and so on
+
+Performance
+------------
+- data staging
+- multiple pipelines e.g. 5k
