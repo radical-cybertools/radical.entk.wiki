@@ -11,6 +11,10 @@ TODO - Issues
   - 9 features/enhancement
   - 5 documentation
 
+Test
+------
+- travis/unit tests/coverage
+
 Use Cases (random order)
 ---------------------------
 - HPC Workflow (Princeton, PSU)
@@ -21,3 +25,8 @@ Use Cases (random order)
 - Harel (Cornell)
 - INSPIRE (UCL)
 
+Platform Support
+----------------
+- Lassen
+- SuperMUC
+- and so on
