@@ -27,6 +27,8 @@ Use Cases (random order)
 
 Platform Support
 ----------------
-- Lassen
-- SuperMUC
+- Lassen at LLNL
+- SuperMUC at UCL
+- Longhorn at TACC
+- Theta at ANL
 - and so on
