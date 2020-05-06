@@ -24,6 +24,7 @@ Use Cases (random order)
 - DeepDriveMD (ANL)
 - Harel (Cornell)
 - INSPIRE (UCL)
+- FACTS (Rutgers)
 
 Platform Support
 ----------------
