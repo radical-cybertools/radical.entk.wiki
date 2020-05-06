@@ -1,8 +1,8 @@
  Milestones
 ------------
-1 month - June Release
-3 months - August Release
-6 months - November Release
+- 1 month - June Release
+- 3 months - August Release
+- 6 months - November Release
 
 TODO - Issues
 ---------------
