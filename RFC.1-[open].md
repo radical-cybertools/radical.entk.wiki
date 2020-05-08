@@ -9,6 +9,8 @@ This is to improve documentation for data staging and iteration at an API layer.
 
 ## Discussion
 
+shared_data behavior: https://github.com/radical-collaboration/hpc-workflows/issues/119
+
 #### Naming, Backward Compatibility
 
 #### Implementation constraints
