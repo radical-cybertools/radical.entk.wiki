@@ -1,8 +1,8 @@
  Milestones
 ------------
-- 1 month - June Release
-- 3 months - August Release
-- 6 months - November Release
+- 1 month - [June Release](../../milestone/19)
+- 3 months - [August Release](../../milestone/21)
+- 6 months - [November Release](../../milestone/24)
 
 TODO - Issues
 ---------------
