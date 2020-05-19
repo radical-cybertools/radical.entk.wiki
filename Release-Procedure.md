@@ -18,7 +18,7 @@
   2. Update the version file: `echo $ENTK_RELEASE_VERSION > VERSION`
   3. Make modifications to the branch: followed by merging devel `git merge devel` (make sure to pull devel before)
   4. Update release notes: `$EDITOR CHANGES.md`
-  5. Commit and push: `git commit -a; git push release/$ENTK_RELEASE_VERSION`
+  5. Commit and push: `git commit -a; git push origin release/$ENTK_RELEASE_VERSION`
   6. Create pull-request of release branch to the master (base): https://github.com/radical-cybertools/radical.entk/pulls
   7. Wait on and/or nudge other developers to review and test
   8. If not approved, `GOTO 3`
