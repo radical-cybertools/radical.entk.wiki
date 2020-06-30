@@ -25,7 +25,7 @@ TODO - Issues
       - more than 68 cpus cannot be utilized on stampede2 [#416](../../issues/416)
     - 3months:
       - pytest never finishes when running locally [#436](../../issues/436)
-      - Key tag not in schema [#429](../../issues/429) 
+      - Key tag not in schema [#429](../../issues/429) **Ioannis**
     - 6months: 
       - delay between stages [#439](../../issues/439)
       - EnTK forks which breaks the RU ZMQ layer [#428](../../issues/428)
