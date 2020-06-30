@@ -6,8 +6,9 @@ Agenda
    - RabbitMQ overhead
 - User support
    - Deployment
-   - cmd/api interface
-   - debugging
+   - error handling
+   - analytics
+- Documentation
 
 Milestones
 ------------
