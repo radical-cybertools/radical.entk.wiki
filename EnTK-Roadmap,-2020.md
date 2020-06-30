@@ -8,7 +8,7 @@ Agenda
    - Deployment
    - error handling
    - analytics
-- Documentation
+- Testing
 
 Milestones
 ------------
