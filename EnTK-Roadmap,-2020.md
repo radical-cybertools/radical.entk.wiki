@@ -1,8 +1,19 @@
- Milestones
+Agenda
+-------
+- Known issues
+   - open tickets
+- Features/enhancements/performance
+   - RabbitMQ overhead
+- User support
+   - Deployment
+   - cmd/api interface
+   - debugging
+
+Milestones
 ------------
-- 1 month - [June Release](../../milestone/19)
-- 3 months - [August Release](../../milestone/21)
-- 6 months - [November Release](../../milestone/24)
+- 1 month - [August Release](../../milestone/19)
+- 3 months - [October Release](../../milestone/21)
+- 6 months - [January Release](../../milestone/24)
 
 TODO - Issues
 ---------------
