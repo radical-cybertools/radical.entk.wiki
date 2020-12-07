@@ -24,4 +24,6 @@ The task manager is responsible for communicating with the runtime system the ta
 
 ### Resource manager / Resource failure.
 
+The AppMan knows the Resource Manager. Currently, the AppMan checks the state of the to understand if it is alive or not. When the resource manager reports a final state, with or without failure, the application manager terminates the execution of the workflow. 
 
+**Proposed Approach**: Create a new resource request and change any task state that is not already final to the initial state. As soon as the resource is up again the workflow execution will continue
